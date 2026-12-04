@@ -1,0 +1,5 @@
+# Secrets: real database password lives only on the server
+config.php
+database.sql
+.DS_Store
+*.zip

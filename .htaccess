@@ -1,0 +1,38 @@
+# Muhammad Hilal Global Consultancy website (PHP)
+Options -Indexes
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Private folders and files
+  RewriteRule ^(app|data)(/|$) - [F,L]
+  RewriteRule ^(config\.php|database\.sql|README-INSTALL\.txt)$ - [F,L]
+  RewriteRule (^|/)\.(?!well-known) - [F,L]
+
+  # Real files (images, CSS, JS, videos) are served directly
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # Everything else goes to the website
+  RewriteRule ^ index.php [QSA,L]
+</IfModule>
+
+# Faster loading: compress text files
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+</IfModule>
+
+# Browser caching for images, CSS, JS and videos
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType text/css "access plus 30 days"
+  ExpiresByType application/javascript "access plus 30 days"
+</IfModule>
