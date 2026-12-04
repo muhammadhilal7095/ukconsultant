@@ -6,15 +6,7 @@ define('APP', __DIR__);
 define('UPLOAD_DIR', ROOT . '/uploads');
 define('ASSET_VERSION', '48');
 
-if (!is_file(ROOT . '/config.php')) {
-  http_response_code(503);
-  header('Content-Type: text/html; charset=utf-8');
-  echo '<!doctype html><meta charset="utf-8"><title>Setup needed</title><div style="font:16px/1.6 system-ui;max-width:640px;margin:60px auto;padding:0 20px">'
-    . '<h1 style="font-size:1.4rem">config.php is missing</h1>'
-    . '<p>In hPanel → File Manager → public_html, rename <b>config.example.php</b> to <b>config.php</b>, '
-    . 'then edit it and fill in DB_NAME, DB_USER and DB_PASS.</p></div>';
-  exit;
-}
+if (!is_file(ROOT . '/config.php')) { require APP . '/setup.php'; }
 require ROOT . '/config.php';
 
 ini_set('display_errors', DEBUG ? '1' : '0');
