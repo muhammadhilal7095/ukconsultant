@@ -48,7 +48,7 @@ function ld_organization(): array {
     'image' => abs_url($s['default_og_image']),
     'email' => or_null($s['contact_email']),
     'telephone' => or_null($s['contact_phone']),
-    'description' => 'UK-focused consultancy for studying, working and starting a business in the United Kingdom: university applications, scholarships, Skilled Worker job search, career coaching, business setup and visa route guidance.',
+    'description' => 'UK-focused consultancy for studying, working and starting a business in the United Kingdom: university applications, fully funded programs, Skilled Worker job search, career coaching, business setup and visa route guidance.',
     'areaServed' => ['@type' => 'Country', 'name' => 'United Kingdom'],
     'address' => $hasAddress ? ['@type' => 'PostalAddress', 'streetAddress' => or_null($s['address_street']), 'addressLocality' => or_null($s['address_city']),
       'postalCode' => or_null($s['address_postcode']), 'addressCountry' => $s['address_country'] ?: 'GB'] : null,
@@ -56,7 +56,7 @@ function ld_organization(): array {
     'contactPoint' => ($s['contact_phone'] || $s['contact_email']) ? ['@type' => 'ContactPoint', 'contactType' => 'customer service',
       'telephone' => or_null($s['contact_phone']), 'email' => or_null($s['contact_email']), 'areaServed' => 'GB', 'availableLanguage' => 'English'] : null,
     'sameAs' => $social ?: null,
-    'knowsAbout' => ['Studying in the UK', 'UK Student visa', 'UK scholarships', 'Skilled Worker visa', 'UK career coaching', 'Innovator Founder visa', 'Global Talent visa', 'UK company formation'],
+    'knowsAbout' => ['Studying in the UK', 'UK Student visa', 'UK fully funded programs', 'Skilled Worker visa', 'UK career coaching', 'Innovator Founder visa', 'Global Talent visa', 'UK company formation'],
   ]);
 }
 
@@ -83,7 +83,7 @@ function ld_faq(array $faqs, string $url): ?array {
 // ---------- Content for built-in pages ----------
 const SERVICES = [
   ['study', 'Studying in the UK', 'University and course shortlisting, applications, personal statements, and CAS and student visa documents.'],
-  ['scholarships', 'UK scholarships and funding', 'Finding Chevening, Commonwealth, GREAT and university awards you are eligible for, and help with essays.'],
+  ['scholarships', 'UK fully funded programs', 'Finding Chevening, Commonwealth, GREAT and university awards you are eligible for, and help with essays.'],
   ['research', 'Research and publication support', 'Mentoring for PhD and DBA proposals, dissertations, research methods, data analysis and journal publication.'],
   ['employment', 'Skilled Worker job search', 'Finding UK employers on the register of licensed sponsors, UK-format CVs and interview practice.'],
   ['career', 'UK career coaching', 'One-to-one help with role targeting, CV and LinkedIn, and competency-based interviews.'],
@@ -93,7 +93,7 @@ const SERVICES = [
   ['immigration', 'UK visa route guidance', 'Explaining which UK routes may fit and the documents each needs; regulated advice given by authorised advisers.'],
 ];
 const RESOURCE_FAQ = [
-  ['q' => 'Can you guarantee me a UK job or visa?', 'a' => 'No. Nobody can honestly guarantee a job, visa, admission or scholarship. Decisions are made by employers, universities, funding bodies and the UK Home Office. We help you make the strongest application you can.'],
+  ['q' => 'Can you guarantee me a UK job or visa?', 'a' => 'No. Nobody can honestly guarantee a job, visa, admission or fully funded place. Decisions are made by employers, universities, funding bodies and the UK Home Office. We help you make the strongest application you can.'],
   ['q' => 'Do you provide immigration advice?', 'a' => 'We give general information about UK routes and help you prepare. Regulated immigration advice is only given by qualified, authorised advisers, and we will always tell you which kind of help you are getting.'],
   ['q' => 'Can you help me find a sponsored job?', 'a' => 'We help with your job search plan, finding employers on the official register of licensed sponsors, your CV and interview practice. The employer always makes the hiring decision.'],
   ['q' => 'How do consultations work?', 'a' => 'By video call, WhatsApp or in person. We start by understanding your background and goals, then go through your options and next steps.'],
@@ -239,7 +239,7 @@ function llms_txt(): string {
   $s = settings();
   $posts = rows("SELECT title, slug, excerpt FROM posts WHERE status = 'published' AND noindex = 0 AND published_at <= UTC_TIMESTAMP() ORDER BY published_at DESC LIMIT 30");
   $pages = rows("SELECT title, slug, subtitle FROM pages WHERE status = 'published' AND noindex = 0");
-  $out = '# ' . $s['site_name'] . "\n\n> UK-focused consultancy helping students, skilled professionals, entrepreneurs and businesses study, work and do business in the United Kingdom. We do not guarantee visas, jobs, admissions or scholarships; regulated immigration advice is given only by authorised advisers.\n\n"
+  $out = '# ' . $s['site_name'] . "\n\n> UK-focused consultancy helping students, skilled professionals, entrepreneurs and businesses study, work and do business in the United Kingdom. We do not guarantee visas, jobs, admissions or fully funded programs; regulated immigration advice is given only by authorised advisers.\n\n"
     . 'Contact: ' . $s['contact_email'] . ' | ' . $s['contact_phone'] . "\n\n## Main pages\n"
     . '- [Services](' . abs_url('/services') . '): ' . implode(', ', array_column(SERVICES, 1)) . "\n"
     . '- [UK opportunities](' . abs_url('/uk-opportunities') . "): overview of study, work, talent and business routes with official GOV.UK links\n"

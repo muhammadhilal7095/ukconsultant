@@ -112,7 +112,7 @@
         <a href="/contact" class="sp-btn">Ask us directly</a>
       </div>
       <div class="rs-acc reveal">
-        <details open><summary>Can you guarantee me a UK job or visa?</summary><p>No. Nobody can honestly guarantee a job, visa, admission or scholarship. Decisions are made by employers, universities, funding bodies and the UK Home Office. We help you make the strongest application you can.</p></details>
+        <details open><summary>Can you guarantee me a UK job or visa?</summary><p>No. Nobody can honestly guarantee a job, visa, admission or fully funded place. Decisions are made by employers, universities, funding bodies and the UK Home Office. We help you make the strongest application you can.</p></details>
         <details><summary>Do you provide immigration advice?</summary><p>We give general information about UK routes and help you prepare. Regulated immigration advice is only given by qualified, authorised advisers, and we'll always tell you which kind of help you're getting.</p></details>
         <details><summary>Can you help me find a sponsored job?</summary><p>We help with your job search plan, finding employers on the official register of licensed sponsors, your CV and interview practice. The employer always makes the hiring decision.</p></details>
         <details><summary>How do consultations work?</summary><p>By video call, WhatsApp or in person. We start by understanding your background and goals, then go through your options and next steps.</p></details>
