@@ -10,7 +10,7 @@ if ($path === '/api/contact' && $method === 'POST') {
   if (!is_array($b)) $b = $_POST;
   if (!empty($b['website'])) json_out(['ok' => true]); // honeypot: bots fill hidden fields
   if (rate_limited('contact', 8, 15 * 60)) json_out(['ok' => false, 'error' => 'Too many messages. Please try again a little later, or contact us on WhatsApp.'], 429);
-  $SERVICES = ['business', 'employment', 'study', 'scholarships', 'research', 'innovator', 'global-talent', 'career', 'immigration', 'general'];
+  $SERVICES = ['business', 'employment', 'study', 'scholarships', 'research', 'courses', 'innovator', 'global-talent', 'career', 'immigration', 'general'];
   $lead = [
     'name' => $clip($b['name'] ?? '', 120), 'email' => $clip($b['email'] ?? '', 160), 'phone' => $clip($b['phone'] ?? '', 40), 'country' => $clip($b['country'] ?? '', 80),
     'service' => in_array($b['service'] ?? '', $SERVICES, true) ? $b['service'] : '', 'message' => $clip($b['message'] ?? '', 5000), 'source_page' => $clip($b['source_page'] ?? '', 200),

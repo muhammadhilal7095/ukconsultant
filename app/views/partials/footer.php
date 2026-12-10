@@ -33,6 +33,7 @@
           <li><a href="/career-resources">Career resources</a></li>
           <li><a href="/blog">Blog</a></li>
           <li><a href="/contact">Contact us</a></li>
+          <li><a href="/courses">Approved courses</a></li>
           <li><a href="/legal">Disclaimer &amp; privacy</a></li>
           <?php foreach ($footerPages ?? [] as $fp): ?><li><a href="/<?= e($fp['slug']) ?>"><?= e($fp['title']) ?></a></li><?php endforeach; ?>
         </ul>

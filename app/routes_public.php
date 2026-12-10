@@ -34,7 +34,7 @@ if ($method !== 'GET' && $method !== 'HEAD') not_found();
 $PAGES = [
   '/' => ['home', 'Home'], '/about' => ['about', 'About us'], '/services' => ['services', 'Our services'],
   '/uk-opportunities' => ['opportunities', 'UK opportunities'], '/career-resources' => ['resources', 'Career resources'],
-  '/contact' => ['contact', 'Contact'], '/legal' => ['legal', 'Disclaimer & privacy'],
+  '/contact' => ['contact', 'Contact'], '/courses' => ['courses', 'Approved courses'], '/legal' => ['legal', 'Disclaimer & privacy'],
 ];
 if (isset($PAGES[$path])) {
   [$view, $label] = $PAGES[$path];

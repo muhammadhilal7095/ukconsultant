@@ -20,7 +20,7 @@
     </a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Main">
-      <?php foreach ([['/', 'Home'], ['/about', 'About Us'], ['/services', 'Our Services'], ['/uk-opportunities', 'UK Opportunities'], ['/career-resources', 'Resources'], ['/blog', 'Blog'], ['/contact', 'Contact Us']] as $n):
+      <?php foreach ([['/', 'Home'], ['/about', 'About Us'], ['/services', 'Our Services'], ['/courses', 'Courses'], ['/uk-opportunities', 'UK Opportunities'], ['/career-resources', 'Resources'], ['/blog', 'Blog'], ['/contact', 'Contact Us']] as $n):
         $active = $n[0] === '/' ? $currentPath === '/' : str_starts_with($currentPath, $n[0]); ?>
       <a href="<?= $n[0] ?>"<?= $active ? ' class="active" aria-current="page"' : '' ?>><?= e($n[1]) ?></a>
       <?php endforeach; ?>

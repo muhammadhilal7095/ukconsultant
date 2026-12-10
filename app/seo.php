@@ -103,11 +103,11 @@ const RESOURCE_FAQ = [
 const PRELOAD = [
   '/' => '/assets/img/hero-video-poster.jpg', '/about' => '/assets/img/about-video-poster.jpg', '/services' => '/assets/img/services-video-poster.jpg',
   '/uk-opportunities' => '/assets/img/hero-video-poster.jpg', '/career-resources' => '/assets/img/resources-video-poster.jpg',
-  '/contact' => '/assets/img/contact-video-poster.jpg', '/blog' => '/assets/img/resources-video-poster.jpg',
+  '/contact' => '/assets/img/contact-video-poster.jpg', '/blog' => '/assets/img/resources-video-poster.jpg', '/courses' => '/assets/img/students-group.jpg',
 ];
 const BUILT_IN_PAGES = [
   ['/', 'Home'], ['/about', 'About us'], ['/services', 'Our services'], ['/uk-opportunities', 'UK opportunities'],
-  ['/career-resources', 'Career resources'], ['/contact', 'Contact'], ['/legal', 'Disclaimer & privacy'], ['/blog', 'Blog'],
+  ['/career-resources', 'Career resources'], ['/contact', 'Contact'], ['/legal', 'Disclaimer & privacy'], ['/blog', 'Blog'], ['/courses', 'Approved courses'],
 ];
 
 // ---------- Build the $seo array every public view receives ----------
@@ -146,8 +146,20 @@ function seo_build(array $o): array {
 }
 
 // SEO for a built-in page, using values edited in Admin → Pages
+// Adds SEO rows for built-in pages created after the database was imported (e.g. /courses).
+// Returns true if a row was added.
+function seo_seed_pages(): bool {
+  static $done = false;
+  if ($done) return false;
+  $done = true;
+  $st = db()->prepare('INSERT IGNORE INTO seo_pages (path, sort, label, title, description) VALUES (?, ?, ?, ?, ?)');
+  $st->execute(['/courses', 9, 'Approved courses', 'Approved Online Courses: Level 2 to Level 8 Diplomas | MH Consultancy', '80 approved diplomas you can study online, from Level 2 certificates to Level 7 and Level 8 diplomas in business, IT, health and social care, education, law and psychology.']);
+  return $st->rowCount() > 0;
+}
+
 function seo_for_builtin(string $path, string $label = ''): array {
   $r = row('SELECT * FROM seo_pages WHERE path = ?', [$path]) ?? [];
+  if (!$r && seo_seed_pages()) $r = row('SELECT * FROM seo_pages WHERE path = ?', [$path]) ?? [];
   $extra = [];
   if ($path === '/services') {
     $items = [];
@@ -182,6 +194,7 @@ function sitemap_xml(): string {
   $pageImages = ['/' => ['/assets/img/hero-video-poster.jpg', '/assets/img/uk-street-flags.jpg'], '/about' => ['/assets/img/about-video-poster.jpg', '/assets/img/westminster.jpg'],
     '/services' => ['/assets/img/services-video-poster.jpg', '/assets/img/study.jpg', '/assets/img/employment.jpg', '/assets/img/business.jpg'], '/uk-opportunities' => ['/assets/img/hero-video-poster.jpg'],
     '/career-resources' => ['/assets/img/resources-video-poster.jpg', '/assets/img/career.jpg'], '/contact' => ['/assets/img/contact-video-poster.jpg']];
+  seo_seed_pages();
   foreach (rows('SELECT path, updated_at, noindex, og_image FROM seo_pages ORDER BY sort') as $r) {
     if (!(int) $r['noindex']) $urls[] = ['loc' => abs_url($r['path']), 'lastmod' => to_iso($r['updated_at']), 'priority' => $r['path'] === '/' ? '1.0' : '0.8',
       'images' => $imgs(array_merge([$r['og_image']], $pageImages[$r['path']] ?? []))];
@@ -231,6 +244,7 @@ function llms_txt(): string {
     . '- [Services](' . abs_url('/services') . '): ' . implode(', ', array_column(SERVICES, 1)) . "\n"
     . '- [UK opportunities](' . abs_url('/uk-opportunities') . "): overview of study, work, talent and business routes with official GOV.UK links\n"
     . '- [Career resources](' . abs_url('/career-resources') . "): UK CV, interview and document checklists, official websites, FAQ\n"
+    . '- [Approved courses](' . abs_url('/courses') . "): 80 online diplomas from Level 2 to Level 8 in business, IT, health and social care, education, law and psychology\n"
     . '- [About](' . abs_url('/about') . ")\n- [Contact](" . abs_url('/contact') . ")\n";
   foreach ($pages as $p) $out .= '- [' . $p['title'] . '](' . abs_url('/' . $p['slug']) . ')' . ($p['subtitle'] ? ': ' . $p['subtitle'] : '') . "\n";
   $out .= "\n## Blog\n";
