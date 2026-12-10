@@ -39,11 +39,6 @@
         <div class="crs-tools__row">
           <label class="crs-search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="sr-only">Search courses</span><input type="search" id="crs-q" placeholder="Search courses, e.g. cyber security, psychology" autocomplete="off"></label>
         </div>
-        <div class="crs-filter"><span class="crs-filter__label">Subject</span><div class="crs-chips" id="crs-subjects" aria-label="Filter by subject"><button type="button" class="crs-chip crs-chip--subj on" data-subject="all" aria-pressed="true">All subjects</button><button type="button" class="crs-chip crs-chip--subj" data-subject="it" aria-pressed="false">IT, Cyber &amp; AI <b>24</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="business" aria-pressed="false">Business &amp; Management <b>19</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="education" aria-pressed="false">Education &amp; Childcare <b>10</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="care" aria-pressed="false">Health &amp; Social Care <b>8</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="safety" aria-pressed="false">Health &amp; Safety <b>5</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="hospitality" aria-pressed="false">Hospitality &amp; Tourism <b>4</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="psychology" aria-pressed="false">Psychology <b>4</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="law" aria-pressed="false">Law <b>4</b></button><button type="button" class="crs-chip crs-chip--subj" data-subject="finance" aria-pressed="false">Accounting &amp; Finance <b>2</b></button></div></div>
-        <div class="crs-filter"><span class="crs-filter__label">Level</span><div class="crs-chips" id="crs-levels" aria-label="Filter by level"><button type="button" class="crs-chip crs-chip--lvl on" data-level="all" aria-pressed="true">All levels</button><button type="button" class="crs-chip crs-chip--lvl" data-level="2" aria-pressed="false">Level 2</button><button type="button" class="crs-chip crs-chip--lvl" data-level="3" aria-pressed="false">Level 3</button><button type="button" class="crs-chip crs-chip--lvl" data-level="4" aria-pressed="false">Level 4</button><button type="button" class="crs-chip crs-chip--lvl" data-level="5" aria-pressed="false">Level 5</button><button type="button" class="crs-chip crs-chip--lvl" data-level="6" aria-pressed="false">Level 6</button><button type="button" class="crs-chip crs-chip--lvl" data-level="7" aria-pressed="false">Level 7</button><button type="button" class="crs-chip crs-chip--lvl" data-level="8" aria-pressed="false">Level 8</button></div></div>
-        <div class="crs-tools__row crs-tools__row--chips">
-          <p class="crs-result" id="crs-result" aria-live="polite">Showing <b>80</b> courses</p>
-        </div>
       </div>
       <p class="crs-empty" id="crs-empty" hidden>No course matches your search. <a href="/contact?service=courses">Ask us</a> and we'll tell you what's available.</p>
 
@@ -53,27 +48,27 @@
           <span class="crs-group__count">6 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="adult social care certificate" data-subject="care">
+          <li class="crs-item" data-name="level 2 adult social care certificate" data-subject="care">
             <span class="crs-item__no">01</span><span class="crs-item__name">Level 2 Adult Social Care Certificate</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Adult%20Social%20Care%20Certificate" aria-label="Enquire about the Level 2 Adult Social Care Certificate"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma for the early years practitioner" data-subject="education">
+          <li class="crs-item" data-name="level 2 diploma for the early years practitioner" data-subject="education">
             <span class="crs-item__no">02</span><span class="crs-item__name">Level 2 Diploma for the Early Years Practitioner</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20for%20the%20Early%20Years%20Practitioner" aria-label="Enquire about the Level 2 Diploma for the Early Years Practitioner"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in business beginners in cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 2 diploma in business beginners in cyber security" data-subject="it">
             <span class="crs-item__no">03</span><span class="crs-item__name">Level 2 Diploma in Business Beginners in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Business%20Beginners%20in%20Cyber%20Security" aria-label="Enquire about the Level 2 Diploma in Business Beginners in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in care care and learning disabilities" data-subject="care">
+          <li class="crs-item" data-name="level 2 diploma in care care and learning disabilities" data-subject="care">
             <span class="crs-item__no">04</span><span class="crs-item__name">Level 2 Diploma in Care Care and Learning Disabilities</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20Care%20and%20Learning%20Disabilities" aria-label="Enquire about the Level 2 Diploma in Care Care and Learning Disabilities"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in care care and mental health" data-subject="care">
+          <li class="crs-item" data-name="level 2 diploma in care care and mental health" data-subject="care">
             <span class="crs-item__no">05</span><span class="crs-item__name">Level 2 Diploma in Care Care and Mental Health</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20Care%20and%20Mental%20Health" aria-label="Enquire about the Level 2 Diploma in Care Care and Mental Health"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in care" data-subject="care">
+          <li class="crs-item" data-name="level 2 diploma in care" data-subject="care">
             <span class="crs-item__no">06</span><span class="crs-item__name">Level 2 Diploma in Care</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care" aria-label="Enquire about the Level 2 Diploma in Care"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -85,55 +80,55 @@
           <span class="crs-group__count">13 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="award in emergency first aid at work" data-subject="safety">
+          <li class="crs-item" data-name="level 3 award in emergency first aid at work" data-subject="safety">
             <span class="crs-item__no">07</span><span class="crs-item__name">Level 3 Award in Emergency First Aid at Work</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Award%20in%20Emergency%20First%20Aid%20at%20Work" aria-label="Enquire about the Level 3 Award in Emergency First Aid at Work"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in business innovation and entrepreneurship" data-subject="business">
+          <li class="crs-item" data-name="level 3 diploma in business innovation and entrepreneurship" data-subject="business">
             <span class="crs-item__no">08</span><span class="crs-item__name">Level 3 Diploma in Business Innovation and Entrepreneurship</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Business%20Innovation%20and%20Entrepreneurship" aria-label="Enquire about the Level 3 Diploma in Business Innovation and Entrepreneurship"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in business management" data-subject="business">
+          <li class="crs-item" data-name="level 3 diploma in business management" data-subject="business">
             <span class="crs-item__no">09</span><span class="crs-item__name">Level 3 Diploma in Business Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Business%20Management" aria-label="Enquire about the Level 3 Diploma in Business Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in cyber security management and operations" data-subject="it">
+          <li class="crs-item" data-name="level 3 diploma in cyber security management and operations" data-subject="it">
             <span class="crs-item__no">10</span><span class="crs-item__name">Level 3 Diploma in Cyber Security Management and Operations</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Cyber%20Security%20Management%20and%20Operations" aria-label="Enquire about the Level 3 Diploma in Cyber Security Management and Operations"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in data science" data-subject="it">
+          <li class="crs-item" data-name="level 3 diploma in data science" data-subject="it">
             <span class="crs-item__no">11</span><span class="crs-item__name">Level 3 Diploma in Data Science</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Data%20Science" aria-label="Enquire about the Level 3 Diploma in Data Science"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in early years education and care (early years educator)" data-subject="education">
+          <li class="crs-item" data-name="level 3 diploma in early years education and care (early years educator)" data-subject="education">
             <span class="crs-item__no">12</span><span class="crs-item__name">Level 3 Diploma in Early Years Education and Care (Early Years Educator)</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Early%20Years%20Education%20and%20Care%20(Early%20Years%20Educator)" aria-label="Enquire about the Level 3 Diploma in Early Years Education and Care (Early Years Educator)"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in information technology" data-subject="it">
+          <li class="crs-item" data-name="level 3 diploma in information technology" data-subject="it">
             <span class="crs-item__no">13</span><span class="crs-item__name">Level 3 Diploma in Information Technology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Diploma%20in%20Information%20Technology" aria-label="Enquire about the Level 3 Diploma in Information Technology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in business and law" data-subject="law">
+          <li class="crs-item" data-name="level 3 extended diploma in business and law" data-subject="law">
             <span class="crs-item__no">14</span><span class="crs-item__name">Level 3 Extended Diploma in Business and Law</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20Business%20and%20Law" aria-label="Enquire about the Level 3 Extended Diploma in Business and Law"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in business management" data-subject="business">
+          <li class="crs-item" data-name="level 3 extended diploma in business management" data-subject="business">
             <span class="crs-item__no">15</span><span class="crs-item__name">Level 3 Extended Diploma in Business Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20Business%20Management" aria-label="Enquire about the Level 3 Extended Diploma in Business Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in business, management and study skills" data-subject="business">
+          <li class="crs-item" data-name="level 3 extended diploma in business, management and study skills" data-subject="business">
             <span class="crs-item__no">16</span><span class="crs-item__name">Level 3 Extended Diploma in Business, Management and Study Skills</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20Business%2C%20Management%20and%20Study%20Skills" aria-label="Enquire about the Level 3 Extended Diploma in Business, Management and Study Skills"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in hospitality and tourism management" data-subject="hospitality">
+          <li class="crs-item" data-name="level 3 extended diploma in hospitality and tourism management" data-subject="hospitality">
             <span class="crs-item__no">17</span><span class="crs-item__name">Level 3 Extended Diploma in Hospitality and Tourism Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20Hospitality%20and%20Tourism%20Management" aria-label="Enquire about the Level 3 Extended Diploma in Hospitality and Tourism Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in it and cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 3 extended diploma in it and cyber security" data-subject="it">
             <span class="crs-item__no">18</span><span class="crs-item__name">Level 3 Extended Diploma in IT and Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20IT%20and%20Cyber%20Security" aria-label="Enquire about the Level 3 Extended Diploma in IT and Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in it and data science" data-subject="it">
+          <li class="crs-item" data-name="level 3 extended diploma in it and data science" data-subject="it">
             <span class="crs-item__no">19</span><span class="crs-item__name">Level 3 Extended Diploma in IT and Data Science</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%203%20Extended%20Diploma%20in%20IT%20and%20Data%20Science" aria-label="Enquire about the Level 3 Extended Diploma in IT and Data Science"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -145,63 +140,63 @@
           <span class="crs-group__count">15 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="diploma in artificial intelligence" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in artificial intelligence" data-subject="it">
             <span class="crs-item__no">20</span><span class="crs-item__name">Level 4 Diploma in Artificial Intelligence</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Artificial%20Intelligence" aria-label="Enquire about the Level 4 Diploma in Artificial Intelligence"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in business management" data-subject="business">
+          <li class="crs-item" data-name="level 4 diploma in business management" data-subject="business">
             <span class="crs-item__no">21</span><span class="crs-item__name">Level 4 Diploma in Business Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Business%20Management" aria-label="Enquire about the Level 4 Diploma in Business Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in cyber security" data-subject="it">
             <span class="crs-item__no">22</span><span class="crs-item__name">Level 4 Diploma in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Cyber%20Security" aria-label="Enquire about the Level 4 Diploma in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in early learning and childcare" data-subject="education">
+          <li class="crs-item" data-name="level 4 diploma in early learning and childcare" data-subject="education">
             <span class="crs-item__no">23</span><span class="crs-item__name">Level 4 Diploma in Early Learning and Childcare</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Early%20Learning%20and%20Childcare" aria-label="Enquire about the Level 4 Diploma in Early Learning and Childcare"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in education and training" data-subject="education">
+          <li class="crs-item" data-name="level 4 diploma in education and training" data-subject="education">
             <span class="crs-item__no">24</span><span class="crs-item__name">Level 4 Diploma in Education and Training</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Education%20and%20Training" aria-label="Enquire about the Level 4 Diploma in Education and Training"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in entrepreneurship" data-subject="business">
+          <li class="crs-item" data-name="level 4 diploma in entrepreneurship" data-subject="business">
             <span class="crs-item__no">25</span><span class="crs-item__name">Level 4 Diploma in Entrepreneurship</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Entrepreneurship" aria-label="Enquire about the Level 4 Diploma in Entrepreneurship"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in health and social care" data-subject="care">
+          <li class="crs-item" data-name="level 4 diploma in health and social care" data-subject="care">
             <span class="crs-item__no">26</span><span class="crs-item__name">Level 4 Diploma in Health and Social Care</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Health%20and%20Social%20Care" aria-label="Enquire about the Level 4 Diploma in Health and Social Care"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in hospitality and tourism management" data-subject="hospitality">
+          <li class="crs-item" data-name="level 4 diploma in hospitality and tourism management" data-subject="hospitality">
             <span class="crs-item__no">27</span><span class="crs-item__name">Level 4 Diploma in Hospitality and Tourism Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Hospitality%20and%20Tourism%20Management" aria-label="Enquire about the Level 4 Diploma in Hospitality and Tourism Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in information technology" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in information technology" data-subject="it">
             <span class="crs-item__no">28</span><span class="crs-item__name">Level 4 Diploma in Information Technology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Information%20Technology" aria-label="Enquire about the Level 4 Diploma in Information Technology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in innovation and future foresight" data-subject="business">
+          <li class="crs-item" data-name="level 4 diploma in innovation and future foresight" data-subject="business">
             <span class="crs-item__no">29</span><span class="crs-item__name">Level 4 Diploma in Innovation and Future Foresight</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Innovation%20and%20Future%20Foresight" aria-label="Enquire about the Level 4 Diploma in Innovation and Future Foresight"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in internet of things (smart home)" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in internet of things (smart home)" data-subject="it">
             <span class="crs-item__no">30</span><span class="crs-item__name">Level 4 Diploma in Internet of Things (Smart Home)</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Internet%20of%20Things%20(Smart%20Home)" aria-label="Enquire about the Level 4 Diploma in Internet of Things (Smart Home)"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in it e-commerce" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in it e-commerce" data-subject="it">
             <span class="crs-item__no">31</span><span class="crs-item__name">Level 4 Diploma in IT E-commerce</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20IT%20E-commerce" aria-label="Enquire about the Level 4 Diploma in IT E-commerce"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in it networking" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in it networking" data-subject="it">
             <span class="crs-item__no">32</span><span class="crs-item__name">Level 4 Diploma in IT Networking</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20IT%20Networking" aria-label="Enquire about the Level 4 Diploma in IT Networking"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in it web design" data-subject="it">
+          <li class="crs-item" data-name="level 4 diploma in it web design" data-subject="it">
             <span class="crs-item__no">33</span><span class="crs-item__name">Level 4 Diploma in IT Web Design</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20IT%20Web%20Design" aria-label="Enquire about the Level 4 Diploma in IT Web Design"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in psychology" data-subject="psychology">
+          <li class="crs-item" data-name="level 4 diploma in psychology" data-subject="psychology">
             <span class="crs-item__no">34</span><span class="crs-item__name">Level 4 Diploma in Psychology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%204%20Diploma%20in%20Psychology" aria-label="Enquire about the Level 4 Diploma in Psychology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -213,87 +208,87 @@
           <span class="crs-group__count">21 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="diploma in artificial intelligence" data-subject="it">
+          <li class="crs-item" data-name="level 5 diploma in artificial intelligence" data-subject="it">
             <span class="crs-item__no">35</span><span class="crs-item__name">Level 5 Diploma in Artificial Intelligence</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Artificial%20Intelligence" aria-label="Enquire about the Level 5 Diploma in Artificial Intelligence"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 5 diploma in cyber security" data-subject="it">
             <span class="crs-item__no">36</span><span class="crs-item__name">Level 5 Diploma in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Cyber%20Security" aria-label="Enquire about the Level 5 Diploma in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in early learning and childcare" data-subject="education">
+          <li class="crs-item" data-name="level 5 diploma in early learning and childcare" data-subject="education">
             <span class="crs-item__no">37</span><span class="crs-item__name">Level 5 Diploma in Early Learning and Childcare</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Early%20Learning%20and%20Childcare" aria-label="Enquire about the Level 5 Diploma in Early Learning and Childcare"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in education and training" data-subject="education">
+          <li class="crs-item" data-name="level 5 diploma in education and training" data-subject="education">
             <span class="crs-item__no">38</span><span class="crs-item__name">Level 5 Diploma in Education and Training</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Education%20and%20Training" aria-label="Enquire about the Level 5 Diploma in Education and Training"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in health and social care" data-subject="care">
+          <li class="crs-item" data-name="level 5 diploma in health and social care" data-subject="care">
             <span class="crs-item__no">39</span><span class="crs-item__name">Level 5 Diploma in Health and Social Care</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Health%20and%20Social%20Care" aria-label="Enquire about the Level 5 Diploma in Health and Social Care"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in psychology" data-subject="psychology">
+          <li class="crs-item" data-name="level 5 diploma in psychology" data-subject="psychology">
             <span class="crs-item__no">40</span><span class="crs-item__name">Level 5 Diploma in Psychology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Diploma%20in%20Psychology" aria-label="Enquire about the Level 5 Diploma in Psychology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in accounting and finance" data-subject="finance">
+          <li class="crs-item" data-name="level 5 extended diploma in accounting and finance" data-subject="finance">
             <span class="crs-item__no">41</span><span class="crs-item__name">Level 5 Extended Diploma in Accounting and Finance</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Accounting%20and%20Finance" aria-label="Enquire about the Level 5 Extended Diploma in Accounting and Finance"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in business management" data-subject="business">
+          <li class="crs-item" data-name="level 5 extended diploma in business management" data-subject="business">
             <span class="crs-item__no">42</span><span class="crs-item__name">Level 5 Extended Diploma in Business Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Business%20Management" aria-label="Enquire about the Level 5 Extended Diploma in Business Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in cyber security" data-subject="it">
             <span class="crs-item__no">43</span><span class="crs-item__name">Level 5 Extended Diploma in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Cyber%20Security" aria-label="Enquire about the Level 5 Extended Diploma in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in education and training management" data-subject="education">
+          <li class="crs-item" data-name="level 5 extended diploma in education and training management" data-subject="education">
             <span class="crs-item__no">44</span><span class="crs-item__name">Level 5 Extended Diploma in Education and Training Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Education%20and%20Training%20Management" aria-label="Enquire about the Level 5 Extended Diploma in Education and Training Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in health and social care" data-subject="care">
+          <li class="crs-item" data-name="level 5 extended diploma in health and social care" data-subject="care">
             <span class="crs-item__no">45</span><span class="crs-item__name">Level 5 Extended Diploma in Health and Social Care</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Health%20and%20Social%20Care" aria-label="Enquire about the Level 5 Extended Diploma in Health and Social Care"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in hospitality and tourism management" data-subject="hospitality">
+          <li class="crs-item" data-name="level 5 extended diploma in hospitality and tourism management" data-subject="hospitality">
             <span class="crs-item__no">46</span><span class="crs-item__name">Level 5 Extended Diploma in Hospitality and Tourism Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Hospitality%20and%20Tourism%20Management" aria-label="Enquire about the Level 5 Extended Diploma in Hospitality and Tourism Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in information technology" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in information technology" data-subject="it">
             <span class="crs-item__no">47</span><span class="crs-item__name">Level 5 Extended Diploma in Information Technology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Information%20Technology" aria-label="Enquire about the Level 5 Extended Diploma in Information Technology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in international business administration" data-subject="business">
+          <li class="crs-item" data-name="level 5 extended diploma in international business administration" data-subject="business">
             <span class="crs-item__no">48</span><span class="crs-item__name">Level 5 Extended Diploma in International Business Administration</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20International%20Business%20Administration" aria-label="Enquire about the Level 5 Extended Diploma in International Business Administration"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in it-e-commerce" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in it-e-commerce" data-subject="it">
             <span class="crs-item__no">49</span><span class="crs-item__name">Level 5 Extended Diploma in IT-E-commerce</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20IT-E-commerce" aria-label="Enquire about the Level 5 Extended Diploma in IT-E-commerce"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in it-networking" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in it-networking" data-subject="it">
             <span class="crs-item__no">50</span><span class="crs-item__name">Level 5 Extended Diploma in IT-Networking</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20IT-Networking" aria-label="Enquire about the Level 5 Extended Diploma in IT-Networking"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in it-web design" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in it-web design" data-subject="it">
             <span class="crs-item__no">51</span><span class="crs-item__name">Level 5 Extended Diploma in IT-Web Design</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20IT-Web%20Design" aria-label="Enquire about the Level 5 Extended Diploma in IT-Web Design"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in law" data-subject="law">
+          <li class="crs-item" data-name="level 5 extended diploma in law" data-subject="law">
             <span class="crs-item__no">52</span><span class="crs-item__name">Level 5 Extended Diploma in Law</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Law" aria-label="Enquire about the Level 5 Extended Diploma in Law"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in networking and cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 5 extended diploma in networking and cyber security" data-subject="it">
             <span class="crs-item__no">53</span><span class="crs-item__name">Level 5 Extended Diploma in Networking and Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Networking%20and%20Cyber%20Security" aria-label="Enquire about the Level 5 Extended Diploma in Networking and Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in occupational health and safety" data-subject="safety">
+          <li class="crs-item" data-name="level 5 extended diploma in occupational health and safety" data-subject="safety">
             <span class="crs-item__no">54</span><span class="crs-item__name">Level 5 Extended Diploma in Occupational Health and Safety</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Occupational%20Health%20and%20Safety" aria-label="Enquire about the Level 5 Extended Diploma in Occupational Health and Safety"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in psychology" data-subject="psychology">
+          <li class="crs-item" data-name="level 5 extended diploma in psychology" data-subject="psychology">
             <span class="crs-item__no">55</span><span class="crs-item__name">Level 5 Extended Diploma in Psychology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%205%20Extended%20Diploma%20in%20Psychology" aria-label="Enquire about the Level 5 Extended Diploma in Psychology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -305,23 +300,23 @@
           <span class="crs-group__count">5 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="diploma in business administration" data-subject="business">
+          <li class="crs-item" data-name="level 6 diploma in business administration" data-subject="business">
             <span class="crs-item__no">56</span><span class="crs-item__name">Level 6 Diploma in Business Administration</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%206%20Diploma%20in%20Business%20Administration" aria-label="Enquire about the Level 6 Diploma in Business Administration"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in business management, leadership and innovation" data-subject="business">
+          <li class="crs-item" data-name="level 6 diploma in business management, leadership and innovation" data-subject="business">
             <span class="crs-item__no">57</span><span class="crs-item__name">Level 6 Diploma in Business Management, Leadership and Innovation</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%206%20Diploma%20in%20Business%20Management%2C%20Leadership%20and%20Innovation" aria-label="Enquire about the Level 6 Diploma in Business Management, Leadership and Innovation"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in global teaching practice" data-subject="education">
+          <li class="crs-item" data-name="level 6 diploma in global teaching practice" data-subject="education">
             <span class="crs-item__no">58</span><span class="crs-item__name">Level 6 Diploma in Global Teaching Practice</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%206%20Diploma%20in%20Global%20Teaching%20Practice" aria-label="Enquire about the Level 6 Diploma in Global Teaching Practice"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in occupational health and safety management" data-subject="safety">
+          <li class="crs-item" data-name="level 6 diploma in occupational health and safety management" data-subject="safety">
             <span class="crs-item__no">59</span><span class="crs-item__name">Level 6 Diploma in Occupational Health and Safety Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%206%20Diploma%20in%20Occupational%20Health%20and%20Safety%20Management" aria-label="Enquire about the Level 6 Diploma in Occupational Health and Safety Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="extended diploma in global teaching practice" data-subject="education">
+          <li class="crs-item" data-name="level 6 extended diploma in global teaching practice" data-subject="education">
             <span class="crs-item__no">60</span><span class="crs-item__name">Level 6 Extended Diploma in Global Teaching Practice</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%206%20Extended%20Diploma%20in%20Global%20Teaching%20Practice" aria-label="Enquire about the Level 6 Extended Diploma in Global Teaching Practice"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -333,79 +328,79 @@
           <span class="crs-group__count">19 courses</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="diploma in accounting and finance" data-subject="finance">
+          <li class="crs-item" data-name="level 7 diploma in accounting and finance" data-subject="finance">
             <span class="crs-item__no">61</span><span class="crs-item__name">Level 7 Diploma in Accounting and Finance</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Accounting%20and%20Finance" aria-label="Enquire about the Level 7 Diploma in Accounting and Finance"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in cyber security" data-subject="it">
+          <li class="crs-item" data-name="level 7 diploma in cyber security" data-subject="it">
             <span class="crs-item__no">62</span><span class="crs-item__name">Level 7 Diploma in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Cyber%20Security" aria-label="Enquire about the Level 7 Diploma in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in data science" data-subject="it">
+          <li class="crs-item" data-name="level 7 diploma in data science" data-subject="it">
             <span class="crs-item__no">63</span><span class="crs-item__name">Level 7 Diploma in Data Science</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Data%20Science" aria-label="Enquire about the Level 7 Diploma in Data Science"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in educational management and leadership" data-subject="education">
+          <li class="crs-item" data-name="level 7 diploma in educational management and leadership" data-subject="education">
             <span class="crs-item__no">64</span><span class="crs-item__name">Level 7 Diploma in Educational Management and Leadership</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Educational%20Management%20and%20Leadership" aria-label="Enquire about the Level 7 Diploma in Educational Management and Leadership"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in health and social care" data-subject="care">
+          <li class="crs-item" data-name="level 7 diploma in health and social care" data-subject="care">
             <span class="crs-item__no">65</span><span class="crs-item__name">Level 7 Diploma in Health and Social Care</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Health%20and%20Social%20Care" aria-label="Enquire about the Level 7 Diploma in Health and Social Care"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in hospitality and tourism management" data-subject="hospitality">
+          <li class="crs-item" data-name="level 7 diploma in hospitality and tourism management" data-subject="hospitality">
             <span class="crs-item__no">66</span><span class="crs-item__name">Level 7 Diploma in Hospitality and Tourism Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Hospitality%20and%20Tourism%20Management" aria-label="Enquire about the Level 7 Diploma in Hospitality and Tourism Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in human resource management" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in human resource management" data-subject="business">
             <span class="crs-item__no">67</span><span class="crs-item__name">Level 7 Diploma in Human Resource Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Human%20Resource%20Management" aria-label="Enquire about the Level 7 Diploma in Human Resource Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in information technology" data-subject="it">
+          <li class="crs-item" data-name="level 7 diploma in information technology" data-subject="it">
             <span class="crs-item__no">68</span><span class="crs-item__name">Level 7 Diploma in Information Technology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Information%20Technology" aria-label="Enquire about the Level 7 Diploma in Information Technology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in international business law" data-subject="law">
+          <li class="crs-item" data-name="level 7 diploma in international business law" data-subject="law">
             <span class="crs-item__no">69</span><span class="crs-item__name">Level 7 Diploma in International Business Law</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20International%20Business%20Law" aria-label="Enquire about the Level 7 Diploma in International Business Law"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in law" data-subject="law">
+          <li class="crs-item" data-name="level 7 diploma in law" data-subject="law">
             <span class="crs-item__no">70</span><span class="crs-item__name">Level 7 Diploma in Law</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Law" aria-label="Enquire about the Level 7 Diploma in Law"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in logistics and supply chain crisis management" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in logistics and supply chain crisis management" data-subject="business">
             <span class="crs-item__no">71</span><span class="crs-item__name">Level 7 Diploma in Logistics and Supply Chain Crisis Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Logistics%20and%20Supply%20Chain%20Crisis%20Management" aria-label="Enquire about the Level 7 Diploma in Logistics and Supply Chain Crisis Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in occupational health and safety management" data-subject="safety">
+          <li class="crs-item" data-name="level 7 diploma in occupational health and safety management" data-subject="safety">
             <span class="crs-item__no">72</span><span class="crs-item__name">Level 7 Diploma in Occupational Health and Safety Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Occupational%20Health%20and%20Safety%20Management" aria-label="Enquire about the Level 7 Diploma in Occupational Health and Safety Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in project management" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in project management" data-subject="business">
             <span class="crs-item__no">73</span><span class="crs-item__name">Level 7 Diploma in Project Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Project%20Management" aria-label="Enquire about the Level 7 Diploma in Project Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in psychology" data-subject="psychology">
+          <li class="crs-item" data-name="level 7 diploma in psychology" data-subject="psychology">
             <span class="crs-item__no">74</span><span class="crs-item__name">Level 7 Diploma in Psychology</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Psychology" aria-label="Enquire about the Level 7 Diploma in Psychology"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in risk management" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in risk management" data-subject="business">
             <span class="crs-item__no">75</span><span class="crs-item__name">Level 7 Diploma in Risk Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Risk%20Management" aria-label="Enquire about the Level 7 Diploma in Risk Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in strategic management and innovation" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in strategic management and innovation" data-subject="business">
             <span class="crs-item__no">76</span><span class="crs-item__name">Level 7 Diploma in Strategic Management and Innovation</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Strategic%20Management%20and%20Innovation" aria-label="Enquire about the Level 7 Diploma in Strategic Management and Innovation"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in strategic management and leadership" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in strategic management and leadership" data-subject="business">
             <span class="crs-item__no">77</span><span class="crs-item__name">Level 7 Diploma in Strategic Management and Leadership</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Strategic%20Management%20and%20Leadership" aria-label="Enquire about the Level 7 Diploma in Strategic Management and Leadership"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="diploma in strategic marketing" data-subject="business">
+          <li class="crs-item" data-name="level 7 diploma in strategic marketing" data-subject="business">
             <span class="crs-item__no">78</span><span class="crs-item__name">Level 7 Diploma in Strategic Marketing</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20Diploma%20in%20Strategic%20Marketing" aria-label="Enquire about the Level 7 Diploma in Strategic Marketing"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="international diploma in occupational health and safety management" data-subject="safety">
+          <li class="crs-item" data-name="level 7 international diploma in occupational health and safety management" data-subject="safety">
             <span class="crs-item__no">79</span><span class="crs-item__name">Level 7 International Diploma in Occupational Health and Safety Management</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%207%20International%20Diploma%20in%20Occupational%20Health%20and%20Safety%20Management" aria-label="Enquire about the Level 7 International Diploma in Occupational Health and Safety Management"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
@@ -417,7 +412,7 @@
           <span class="crs-group__count">1 course</span>
         </header>
         <ul class="crs-list">
-          <li class="crs-item" data-name="diploma in strategic management and leadership" data-subject="business">
+          <li class="crs-item" data-name="level 8 diploma in strategic management and leadership" data-subject="business">
             <span class="crs-item__no">80</span><span class="crs-item__name">Level 8 Diploma in Strategic Management and Leadership</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%208%20Diploma%20in%20Strategic%20Management%20and%20Leadership" aria-label="Enquire about the Level 8 Diploma in Strategic Management and Leadership"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>

@@ -2431,3 +2431,5 @@ a { color: var(--red-600); }
   .crs-item__name { font-size: .9rem; }
   .crs-item__ask { width: 28px; height: 28px; padding: 0; opacity: .7; }
 }
+/* Courses: search only */
+.crs-tools { gap: 0; padding: 12px; }

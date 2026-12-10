@@ -253,14 +253,14 @@
   var level = 'all';
   var subj = 'all';
   function apply() {
-    var term = q.value.trim().toLowerCase();
+    var words = q.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     var shown = 0;
     Array.prototype.forEach.call(groups, function (g) {
       var okLevel = level === 'all' || g.getAttribute('data-level') === level;
       var count = 0;
       Array.prototype.forEach.call(g.querySelectorAll('.crs-item'), function (it) {
         var ok = okLevel && (subj === 'all' || it.getAttribute('data-subject') === subj) &&
-          (!term || it.getAttribute('data-name').indexOf(term) !== -1);
+          words.every(function (w) { return it.getAttribute('data-name').indexOf(w) !== -1; });
         it.hidden = !ok;
         if (ok) count++;
       });
