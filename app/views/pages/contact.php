@@ -69,7 +69,6 @@
             <li><span class="ct__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><small>Office</small><span>Manchester, United Kingdom</span></div></li>
             <li><span class="ct__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><div><small>Office hours</small><span>Monday to Friday, 9:00 to 18:00</span></div></li>
           </ul>
-          <p class="ct__note">Consultations by video call, WhatsApp or in person.</p>
         </div>
         <div class="ct__next">
           <h3>What happens next</h3>
