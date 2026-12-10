@@ -110,7 +110,7 @@
         <div class="promise promise--no reveal">
           <h3><span>✕</span> We won't</h3>
           <ul>
-            <li>Promise you a visa, a job, an admission or a place on a fully funded program</li>
+            <li>Promise you a visa, a job, an admission or a place on a fully funded programme</li>
             <li>Pretend we decide anything. Employers, universities and the Home Office do</li>
             <li>Give regulated immigration advice ourselves unless we're authorised to</li>
             <li>Push you towards a service you don't need</li>

@@ -28,7 +28,7 @@
     { id: 'study', words: ['study', 'student', 'university', 'uni', 'college', 'course', 'admission', 'masters', 'master', 'bachelor', 'degree', 'cas', 'ucas', 'phd', 'parhai', 'parhna', 'tuition'],
       answer: 'Great, that\'s one of the things we help with most. We\'ll help you pick universities and courses that actually suit you (not just the ones at the top of the rankings), get your personal statement into shape, and sort out the CAS and visa paperwork.<br><br>Most students leave with a proper shortlist, a much stronger statement and a clear list of documents to gather.',
       actions: [A.book('study'), A.details('study')],
-      chips: ['Any fully funded programs?', 'Can I work after?', 'Do I need IELTS?'] },
+      chips: ['Any fully funded programmes?', 'Can I work after?', 'Do I need IELTS?'] },
     { id: 'research', words: ['research', 'phd', 'dba', 'thesis', 'dissertation', 'journal', 'publication', 'publish', 'paper', 'proposal', 'spss', 'conference', 'literature review', 'methodology'],
       answer: 'Yes, we mentor researchers. That covers PhD and DBA proposals, dissertations, research methods and data analysis, and getting a paper ready for a journal or conference. You do the research and the writing; we guide you and give feedback on your drafts.',
       actions: [A.book('research'), A.details('research')],
@@ -36,7 +36,7 @@
 
 
     { id: 'scholarships', words: ['scholarship', 'scholarships', 'funding', 'funded', 'chevening', 'commonwealth', 'fully funded', 'bursary', 'grant', 'free study'],
-      answer: 'Honestly, fully funded programs are tough, and a lot of people apply to ones they were never eligible for. We go through Chevening, Commonwealth, GREAT and university awards with you, pick the ones you have a real shot at, and then work on the essays together.',
+      answer: 'Honestly, fully funded programmes are tough, and a lot of people apply to ones they were never eligible for. We go through Chevening, Commonwealth, GREAT and university awards with you, pick the ones you have a real shot at, and then work on the essays together.',
       actions: [A.book('scholarships'), A.details('scholarships')],
       chips: ['I want to study', 'What does it cost?'] },
 
@@ -106,7 +106,7 @@
       chips: ['What does it cost?', 'How can I contact you?'] },
 
     { id: 'which', words: ['which service', 'not sure', 'confused', 'help me choose', 'what should i', 'which one', 'recommend', 'suggest', 'best option', 'which visa', 'best visa', 'best for me', 'which visa fits', 'where to start'],
-      answer: 'No problem, lots of people aren\'t sure at first. Roughly:<br>• Students usually start with <b>studying in the UK</b> or <b>fully funded programs</b><br>• Skilled professionals with <b>Skilled Worker jobs</b><br>• Founders with the <b>Innovator Founder visa</b><br>• People recognised in research, arts or tech with <b>Global Talent</b><br>• Business owners with a <b>business consultation</b><br><br>If you\'re still unsure, book a general chat and we\'ll work it out together.',
+      answer: 'No problem, lots of people aren\'t sure at first. Roughly:<br>• Students usually start with <b>studying in the UK</b> or <b>fully funded programmes</b><br>• Skilled professionals with <b>Skilled Worker jobs</b><br>• Founders with the <b>Innovator Founder visa</b><br>• People recognised in research, arts or tech with <b>Global Talent</b><br>• Business owners with a <b>business consultation</b><br><br>If you\'re still unsure, book a general chat and we\'ll work it out together.',
       actions: [A.book('general', 'Book a general chat'), A.page('See all services', '/services')],
       chips: ['I want to study', 'I\'m looking for a job', 'I want to start a business'] },
 
@@ -136,7 +136,7 @@
   // Chip text → intent id (so chips always land on the right answer)
   var CHIP_MAP = {
     'i want to study': 'study', 'i\'m looking for a job': 'employment', 'i want to start a business': 'business', 'what does it cost?': 'price',
-    'any fully funded programs?': 'scholarships', 'can i work after?': 'graduate', 'do i need ielts?': 'english', 'help with my cv': 'career',
+    'any fully funded programmes?': 'scholarships', 'can i work after?': 'graduate', 'do i need ielts?': 'english', 'help with my cv': 'career',
     'i\'m a nurse or doctor': 'health', 'can you guarantee a job?': 'guarantee', 'can you guarantee a visa?': 'guarantee',
     'tell me about the founder visa': 'innovator', 'what about global talent?': 'talent', 'not sure where to start': 'which',
     'are you regulated?': 'regulated', 'how does it work?': 'consult', 'how can i contact you?': 'contact'

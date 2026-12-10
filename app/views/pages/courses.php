@@ -60,13 +60,13 @@
             <span class="crs-item__no">03</span><span class="crs-item__name">Level 2 Diploma in Business Beginners in Cyber Security</span>
             <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Business%20Beginners%20in%20Cyber%20Security" aria-label="Enquire about the Level 2 Diploma in Business Beginners in Cyber Security"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="level 2 diploma in care care and learning disabilities" data-subject="care">
-            <span class="crs-item__no">04</span><span class="crs-item__name">Level 2 Diploma in Care Care and Learning Disabilities</span>
-            <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20Care%20and%20Learning%20Disabilities" aria-label="Enquire about the Level 2 Diploma in Care Care and Learning Disabilities"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+          <li class="crs-item" data-name="level 2 diploma in care and learning disabilities" data-subject="care">
+            <span class="crs-item__no">04</span><span class="crs-item__name">Level 2 Diploma in Care and Learning Disabilities</span>
+            <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20and%20Learning%20Disabilities" aria-label="Enquire about the Level 2 Diploma in Care and Learning Disabilities"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
-          <li class="crs-item" data-name="level 2 diploma in care care and mental health" data-subject="care">
-            <span class="crs-item__no">05</span><span class="crs-item__name">Level 2 Diploma in Care Care and Mental Health</span>
-            <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20Care%20and%20Mental%20Health" aria-label="Enquire about the Level 2 Diploma in Care Care and Mental Health"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
+          <li class="crs-item" data-name="level 2 diploma in care and mental health" data-subject="care">
+            <span class="crs-item__no">05</span><span class="crs-item__name">Level 2 Diploma in Care and Mental Health</span>
+            <a class="crs-item__ask" href="/contact?service=courses&amp;course=Level%202%20Diploma%20in%20Care%20and%20Mental%20Health" aria-label="Enquire about the Level 2 Diploma in Care and Mental Health"><span>Enquire</span><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a>
           </li>
           <li class="crs-item" data-name="level 2 diploma in care" data-subject="care">
             <span class="crs-item__no">06</span><span class="crs-item__name">Level 2 Diploma in Care</span>

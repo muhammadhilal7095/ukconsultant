@@ -74,7 +74,7 @@
           <article class="op-route reveal">
             <span class="op-route__num">1.3</span>
             <div>
-              <h3>Fully funded programs</h3>
+              <h3>Fully funded programmes</h3>
               <p>Chevening, Commonwealth, GREAT and university awards, each with its own rules and deadlines.</p>
               <ul class="op-tags"><li>Apply early</li><li>Strong essays</li></ul>
             </div>

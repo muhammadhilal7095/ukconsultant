@@ -4,7 +4,7 @@ declare(strict_types=1);
 define('ROOT', dirname(__DIR__));
 define('APP', __DIR__);
 define('UPLOAD_DIR', ROOT . '/uploads');
-define('ASSET_VERSION', '68');
+define('ASSET_VERSION', '69');
 
 if (!is_file(ROOT . '/config.php')) { require APP . '/setup.php'; }
 require ROOT . '/config.php';
@@ -49,7 +49,7 @@ function settings(bool $fresh = false): array {
   if ($cache === null || $fresh) {
     $cache = [];
     foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
-    if (!isset($cache['brand_v3'])) {
+    if (!isset($cache['brand_v4'])) {
       brand_rename();
       $cache = [];
       foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
@@ -58,7 +58,7 @@ function settings(bool $fresh = false): array {
       'site_name' => 'Platinum Pathway Services', 'site_url' => '', 'default_og_image' => '/assets/img/hero-video-poster.jpg',
       'contact_email' => '', 'contact_phone' => '', 'notify_email' => '', 'gsc_verification' => '', 'bing_verification' => '', 'ga4_id' => '',
       'head_code' => '', 'body_code' => '', 'posts_per_page' => '9', 'social_linkedin' => '', 'social_facebook' => '', 'social_instagram' => '',
-      'social_youtube' => '', 'social_x' => '', 'social_tiktok' => '', 'twitter_handle' => '', 'address_street' => '', 'address_city' => '',
+      'social_youtube' => '', 'social_x' => '', 'social_tiktok' => '', 'twitter_handle' => '', 'address_street' => '', 'address_city' => 'Manchester',
       'address_postcode' => '', 'address_country' => 'GB', 'opening_hours' => '', 'author_bio' => '', 'force_canonical_host' => '0',
       'indexnow_enabled' => '1', 'indexnow_key' => '',
     ];
@@ -75,7 +75,17 @@ function brand_rename(): void {
       try { q("UPDATE `$t` SET `$c` = REPLACE(`$c`, ?, ?) WHERE `$c` LIKE ?", [$a, $b, '%' . $a . '%']); } catch (Throwable $e) {}
     }
   }
-  try { q("INSERT INTO settings (setting_key, setting_value) VALUES ('brand_v3', '1') ON DUPLICATE KEY UPDATE setting_value = '1'"); } catch (Throwable $e) {}
+  // content fixes: nine services, fully funded programmes, office in Manchester
+  $fixes = [
+    ["UPDATE seo_pages SET description = ? WHERE path = '/services' AND description LIKE 'Eight UK services%'", ['Nine UK services: study and fully funded programmes, Skilled Worker job search, career coaching, business setup, research and publication, Innovator Founder and Global Talent guidance.']],
+    ["UPDATE posts SET content = REPLACE(content, '>scholarships service</a>', '>fully funded programmes service</a>')", []],
+    ["UPDATE seo_pages SET description = REPLACE(description, 'fully funded programmes', 'fully funded programmes')", []],
+    ["UPDATE seo_pages SET title = REPLACE(title, 'fully funded programmes', 'fully funded programmes')", []],
+    ["INSERT INTO settings (setting_key, setting_value) VALUES ('address_city', 'Manchester') ON DUPLICATE KEY UPDATE setting_value = IF(setting_value = '', 'Manchester', setting_value)", []],
+    ["INSERT INTO settings (setting_key, setting_value) VALUES ('address_country', 'GB') ON DUPLICATE KEY UPDATE setting_value = IF(setting_value = '', 'GB', setting_value)", []],
+  ];
+  foreach ($fixes as [$sql, $args]) { try { q($sql, $args); } catch (Throwable $e) {} }
+  try { q("INSERT INTO settings (setting_key, setting_value) VALUES ('brand_v4', '1') ON DUPLICATE KEY UPDATE setting_value = '1'"); } catch (Throwable $e) {}
 }
 function setting(string $k): string { return settings()[$k] ?? ''; }
 function save_settings(array $vals): void {

@@ -25,7 +25,7 @@
           <p>Pick the closest one. It takes you straight to the details.</p>
         </div>
         <ul class="hero__list">
-          <li style="--i:0"><a href="/services#study"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><span class="txt"><b>I want to study in the UK</b><small>Universities, applications, fully funded programs</small></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></li>
+          <li style="--i:0"><a href="/services#study"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span><span class="txt"><b>I want to study in the UK</b><small>Universities, applications, fully funded programmes</small></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></li>
           <li style="--i:1"><a href="/services#employment"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span><span class="txt"><b>I'm looking for a UK job</b><small>Sponsored roles and a UK-style CV</small></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></li>
           <li style="--i:2"><a href="/services#business"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="txt"><b>I want to set up a business</b><small>Company setup and Innovator Founder</small></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></li>
           <li style="--i:3"><a href="/services#global-talent"><span class="dot"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="txt"><b>I might qualify for Global Talent</b><small>Research, digital tech and the arts</small></span><svg class="go" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></a></li>
@@ -131,11 +131,11 @@
           <a class="lux__img" href="/services#scholarships" tabindex="-1" aria-hidden="true"><img src="/assets/img/scholarships.jpg" alt="Notebook and laptop on a desk" loading="lazy"><span class="lux__cat">Study</span></a>
           <div class="lux__body">
             <span class="lux__num">04</span>
-            <h3><a href="/services#scholarships">Fully funded programs</a></h3>
+            <h3><a href="/services#scholarships">Fully funded programmes</a></h3>
             <p>Chevening, Commonwealth and university awards you can realistically win.</p>
             <div class="lux__foot">
               <a class="lux__book" href="/contact?service=scholarships">Book a consultation</a>
-              <a class="lux__go" href="/services#scholarships" aria-label="Details about Fully funded programs"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="lux__go" href="/services#scholarships" aria-label="Details about Fully funded programmes"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
         </article>
@@ -221,7 +221,7 @@
         </div>
         <div class="paths__head reveal" aria-hidden="true"><span>If you are a</span><span>Start with</span></div>
         <nav class="paths__list" aria-label="Find your service">
-          <a class="path reveal" href="/services#study"><span class="path__who">Student</span><span class="path__to">Studying in the UK &amp; fully funded programs</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
+          <a class="path reveal" href="/services#study"><span class="path__who">Student</span><span class="path__to">Studying in the UK &amp; fully funded programmes</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#employment"><span class="path__who">Skilled professional</span><span class="path__to">Skilled Worker jobs</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#innovator"><span class="path__who">Entrepreneur</span><span class="path__to">Innovator Founder visa</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#global-talent"><span class="path__who">Senior or award-winning professional</span><span class="path__to">Global Talent visa</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
@@ -288,7 +288,7 @@
         <div class="note__body">
           <span class="luxs__rule note__rule" aria-hidden="true"></span>
           <h2>A word about guarantees</h2>
-          <p>If anyone promises you a UK visa, a guaranteed job or a confirmed place on a fully funded program, be careful.</p>
+          <p>If anyone promises you a UK visa, a guaranteed job or a confirmed place on a fully funded programme, be careful.</p>
           <p>What we can do is tell you honestly whether your application has a real chance, help you make it as strong as possible, and stop you spending money on routes you don't qualify for.</p>
           <p>Formal immigration advice, the kind regulated by law in the UK, is only given by an authorised adviser. We'll always tell you which kind of help you're getting.</p>
           <div class="note__sign">

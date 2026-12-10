@@ -29,7 +29,7 @@
       <p>Under UK law, immigration advice and services may be provided only by advisers who are appropriately regulated or otherwise legally authorised, for example those regulated by the Immigration Advice Authority (IAA) or by a recognised legal professional body. Where a client requires regulated immigration advice, it is provided only by such an adviser. [Insert your IAA registration number, or the name and registration details of your regulated partner adviser.]</p>
       <p>You can check whether an adviser is authorised at <a href="https://www.gov.uk/find-an-immigration-adviser" target="_blank" rel="noopener">Find an immigration adviser – GOV.UK</a>.</p>
       <h3 id="guarantees">No guaranteed outcomes</h3>
-      <p>We do not guarantee any job offer, visa, university admission, fully funded program or endorsement. All decisions are made solely by the relevant employers, educational institutions, funding bodies, endorsing bodies and the UK Home Office.</p>
+      <p>We do not guarantee any job offer, visa, university admission, fully funded programme or endorsement. All decisions are made solely by the relevant employers, educational institutions, funding bodies, endorsing bodies and the UK Home Office.</p>
       <h3 id="employment">Employment services</h3>
       <p>Our employment-related services, such as job search assistance and CV preparation, are delivered in line with applicable UK recruitment and employment agency rules. We do not charge job seekers fees for finding them work where this is prohibited.</p>
       <h3>Third-party links</h3>
