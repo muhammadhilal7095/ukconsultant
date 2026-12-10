@@ -34,9 +34,9 @@
   <?php if ($settings['gsc_verification']): ?><meta name="google-site-verification" content="<?= e($settings['gsc_verification']) ?>"><?php endif; ?>
   <?php if ($settings['bing_verification']): ?><meta name="msvalidate.01" content="<?= e($settings['bing_verification']) ?>"><?php endif; ?>
 
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" href="/favicon.svg?v=<?= e($assetVersion) ?>" type="image/svg+xml">
+  <link rel="icon" href="/favicon-48.png?v=<?= e($assetVersion) ?>" sizes="48x48" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=<?= e($assetVersion) ?>">
   <link rel="manifest" href="/site.webmanifest">
   <link rel="alternate" type="application/rss+xml" title="<?= e($site['name']) ?> blog" href="/blog/feed.xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
