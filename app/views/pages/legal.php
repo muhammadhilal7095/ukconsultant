@@ -36,7 +36,7 @@
       <p>This website links to external sites, including official government sources. We are not responsible for the content of external websites.</p>
 
       <h2 id="privacy" style="margin-top:60px;scroll-margin-top:110px">Privacy Policy</h2>
-      <p>Muhammad Hilal Global Consultancy respects your privacy. We collect the information you give us through our contact form, by email or by phone (such as your name, contact details and information about your goals) so that we can respond to your enquiry and provide our services.</p>
+      <p>Platinum Pathway Services respects your privacy. We collect the information you give us through our contact form, by email or by phone (such as your name, contact details and information about your goals) so that we can respond to your enquiry and provide our services.</p>
       <ul>
         <li>We use your data only to communicate with you and deliver the services you request.</li>
         <li>We do not sell your personal data.</li>

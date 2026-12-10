@@ -4,7 +4,7 @@ declare(strict_types=1);
 define('ROOT', dirname(__DIR__));
 define('APP', __DIR__);
 define('UPLOAD_DIR', ROOT . '/uploads');
-define('ASSET_VERSION', '66');
+define('ASSET_VERSION', '67');
 
 if (!is_file(ROOT . '/config.php')) { require APP . '/setup.php'; }
 require ROOT . '/config.php';
@@ -49,8 +49,13 @@ function settings(bool $fresh = false): array {
   if ($cache === null || $fresh) {
     $cache = [];
     foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
+    if (!isset($cache['brand_v3'])) {
+      brand_rename();
+      $cache = [];
+      foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
+    }
     $cache += [
-      'site_name' => 'Muhammad Hilal Global Consultancy', 'site_url' => '', 'default_og_image' => '/assets/img/hero-video-poster.jpg',
+      'site_name' => 'Platinum Pathway Services', 'site_url' => '', 'default_og_image' => '/assets/img/hero-video-poster.jpg',
       'contact_email' => '', 'contact_phone' => '', 'notify_email' => '', 'gsc_verification' => '', 'bing_verification' => '', 'ga4_id' => '',
       'head_code' => '', 'body_code' => '', 'posts_per_page' => '9', 'social_linkedin' => '', 'social_facebook' => '', 'social_instagram' => '',
       'social_youtube' => '', 'social_x' => '', 'social_tiktok' => '', 'twitter_handle' => '', 'address_street' => '', 'address_city' => '',
@@ -59,6 +64,18 @@ function settings(bool $fresh = false): array {
     ];
   }
   return $cache;
+}
+// One-time rename of the business in existing data: Muhammad Hilal -> Platinum Pathway Services
+function brand_rename(): void {
+  $n = 'Platinum Pathway Services';
+  $pairs = [['Muhammad Hilal Global Consultancy', $n], ['Muhammad Hilal Consultancy', $n], ['Muhammad Hilal Blog', $n . ' Blog'], ['MH Consultancy', $n], ['Muhammad Hilal', $n], ['| MH', '| ' . $n]];
+  $cols = [['settings', 'setting_value'], ['seo_pages', 'title'], ['seo_pages', 'description'], ['posts', 'author_name'], ['posts', 'meta_title'], ['posts', 'meta_description'], ['pages', 'meta_title'], ['pages', 'meta_description']];
+  foreach ($cols as [$t, $c]) {
+    foreach ($pairs as [$a, $b]) {
+      try { q("UPDATE `$t` SET `$c` = REPLACE(`$c`, ?, ?) WHERE `$c` LIKE ?", [$a, $b, '%' . $a . '%']); } catch (Throwable $e) {}
+    }
+  }
+  try { q("INSERT INTO settings (setting_key, setting_value) VALUES ('brand_v3', '1') ON DUPLICATE KEY UPDATE setting_value = '1'"); } catch (Throwable $e) {}
 }
 function setting(string $k): string { return settings()[$k] ?? ''; }
 function save_settings(array $vals): void {

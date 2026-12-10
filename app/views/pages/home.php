@@ -292,8 +292,8 @@
           <p>What we can do is tell you honestly whether your application has a real chance, help you make it as strong as possible, and stop you spending money on routes you don't qualify for.</p>
           <p>Formal immigration advice, the kind regulated by law in the UK, is only given by an authorised adviser. We'll always tell you which kind of help you're getting.</p>
           <div class="note__sign">
-            <span class="note__avatar" aria-hidden="true">MH</span>
-            <div><span class="note__name">Muhammad Hilal</span><span class="note__role">Muhammad Hilal Global Consultancy</span></div>
+            <span class="note__avatar" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" width="240" height="144" alt="" style="width:74%;height:auto"></span>
+            <div><span class="note__name">Platinum Pathway Services</span><span class="note__role">UK study, work and business consultancy</span></div>
           </div>
           <a class="note__check" href="https://www.gov.uk/find-an-immigration-adviser" target="_blank" rel="noopener">Check any immigration adviser on GOV.UK <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
         </div>

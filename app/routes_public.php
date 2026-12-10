@@ -55,7 +55,7 @@ switch ($path) {
   case '/blog/feed.xml': text_out(rss_xml(), 'application/rss+xml; charset=utf-8');
   case '/healthz': json_out(['ok' => true]);
   case '/site.webmanifest':
-    text_out(json_encode(['name' => setting('site_name'), 'short_name' => 'MH Consultancy', 'start_url' => '/', 'display' => 'standalone', 'background_color' => '#0a1630', 'theme_color' => '#0a1630',
+    text_out(json_encode(['name' => setting('site_name'), 'short_name' => 'Platinum Pathway', 'start_url' => '/', 'display' => 'standalone', 'background_color' => '#0a1630', 'theme_color' => '#0a1630',
       'icons' => [['src' => '/icon-192.png', 'sizes' => '192x192', 'type' => 'image/png'], ['src' => '/icon-512.png', 'sizes' => '512x512', 'type' => 'image/png'], ['src' => '/favicon.svg', 'sizes' => 'any', 'type' => 'image/svg+xml']]],
       JSON_UNESCAPED_SLASHES), 'application/manifest+json');
 }

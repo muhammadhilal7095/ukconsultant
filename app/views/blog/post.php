@@ -10,7 +10,7 @@
         <h1><?= e($post['title']) ?></h1>
         <?php if ($post['excerpt']): ?><p class="bp-lead"><?= e($post['excerpt']) ?></p><?php endif; ?>
         <div class="bp-meta">
-          <span class="bp-av" aria-hidden="true">MH</span>
+          <span class="bp-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
           <div>
             <b><?= e($post['author_name'] ?: $site['name']) ?></b>
             <span><time datetime="<?= e($seo['publishedTime']) ?>"><?= e(format_date($post['published_at'])) ?></time><?php if ($updated): ?> · Updated <time datetime="<?= e($seo['modifiedTime']) ?>"><?= e(format_date($post['updated_at'])) ?></time><?php endif; ?> · <?= $readMins ?> min read</span>
@@ -43,11 +43,11 @@
         <?php endif; ?>
 
         <div class="bp-author">
-          <span class="bp-author__av" aria-hidden="true">MH</span>
+          <span class="bp-author__av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
           <div>
             <small>Written by</small>
             <b><?= e($post['author_name'] ?: $site['name']) ?></b>
-            <p><?= e($authorBio ?: 'Muhammad Hilal Global Consultancy helps students, professionals and founders plan their move to the UK, with honest advice on study, work and business routes.') ?></p>
+            <p><?= e($authorBio ?: 'Platinum Pathway Services helps students, professionals and founders plan their move to the UK, with honest advice on study, work and business routes.') ?></p>
             <a href="/about">About us →</a>
           </div>
         </div>

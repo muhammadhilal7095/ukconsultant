@@ -44,7 +44,7 @@
 </head>
 <body class="ad">
 <aside class="ad-side" id="ad-side" aria-label="Admin menu">
-  <a class="ad-brand" href="/admin"><span>MH</span><div><b>Admin</b><small><?= e($settings['site_name']) ?></small></div></a>
+  <a class="ad-brand" href="/admin"><span><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span><div><b>Admin</b><small><?= e($settings['site_name']) ?></small></div></a>
   <nav class="ad-nav">
     <?php foreach ($GROUPS as $g): ?>
       <?php if ($g[0]): ?><div class="ad-nav__group"><?= e($g[0]) ?></div><?php endif; ?>

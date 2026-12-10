@@ -51,7 +51,7 @@
           <h2><?= e($first['title']) ?></h2>
           <p><?= e(truncate($first['excerpt'], 190)) ?></p>
           <div class="bf-card__meta">
-            <span class="bf-av" aria-hidden="true">MH</span>
+            <span class="bf-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
             <span><b><?= e($first['author_name'] ?: $site['name']) ?></b><?= e(format_date($first['published_at'])) ?> · <?= reading_time($first['content']) ?> min read</span>
             <span class="bf-card__go"><?= $arrow ?></span>
           </div>

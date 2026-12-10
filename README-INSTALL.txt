@@ -1,4 +1,4 @@
-MUHAMMAD HILAL GLOBAL CONSULTANCY: WEBSITE (PHP + MySQL)
+PLATINUM PATHWAY SERVICES: WEBSITE (PHP + MySQL)
 =======================================================
 
 Works on normal Hostinger web hosting. Node.js is not needed.

@@ -9,7 +9,7 @@
   <link rel="stylesheet" href="/admin-assets/admin.css?v=<?= e($assetVersion) ?>">
 </head>
 <body class="ad-login">
-  <div class="ad-login__art" aria-hidden="true"><div><span>MH</span><h2>Muhammad Hilal<br>Global Consultancy</h2><p>Website admin</p></div></div>
+  <div class="ad-login__art" aria-hidden="true"><div><span><img src="/assets/img/logo-mark-white.png" width="240" height="144" alt="" style="width:74%;height:auto"></span><h2>Platinum Pathway<br>Services</h2><p>Website admin</p></div></div>
   <main class="ad-login__form">
     <form method="post" action="/admin/login">
       <h1>Sign in</h1>

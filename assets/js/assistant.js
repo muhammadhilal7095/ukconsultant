@@ -177,8 +177,8 @@
   root.innerHTML =
     '<button class="mha-launch" type="button" aria-label="Ask us a question" aria-expanded="false" aria-controls="mha-panel">' + ICON_CHAT + '<span class="mha-dot" aria-hidden="true"></span></button>' +
     '<div class="mha-tip" role="status">Got a question? <b>Ask here</b></div>' +
-    '<section class="mha-panel" id="mha-panel" role="dialog" aria-label="Chat with Muhammad Hilal Global Consultancy" aria-hidden="true">' +
-      '<header class="mha-head"><span class="mha-av">MH</span><div><strong>Muhammad Hilal Consultancy</strong><small><i></i>Quick answers about our services</small></div>' +
+    '<section class="mha-panel" id="mha-panel" role="dialog" aria-label="Chat with Platinum Pathway Services" aria-hidden="true">' +
+      '<header class="mha-head"><span class="mha-av"><img src="/assets/img/logo-mark-white.png" alt="" style="width:78%;height:auto"></span><div><strong>Platinum Pathway Services</strong><small><i></i>Quick answers about our services</small></div>' +
       '<button class="mha-icon mha-reset" type="button" aria-label="Start over" title="Start over">' + ICON_RESET + '</button>' +
       '<button class="mha-icon mha-close" type="button" aria-label="Close">' + ICON_X + '</button></header>' +
       '<div class="mha-body" aria-live="polite"></div>' +

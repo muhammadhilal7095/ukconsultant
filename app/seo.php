@@ -153,7 +153,7 @@ function seo_seed_pages(): bool {
   if ($done) return false;
   $done = true;
   $st = db()->prepare('INSERT IGNORE INTO seo_pages (path, sort, label, title, description) VALUES (?, ?, ?, ?, ?)');
-  $st->execute(['/courses', 9, 'Approved courses', 'Approved Online Courses: Level 2 to Level 8 Diplomas | MH Consultancy', '80 approved diplomas you can study online, from Level 2 certificates to Level 7 and Level 8 diplomas in business, IT, health and social care, education, law and psychology.']);
+  $st->execute(['/courses', 9, 'Approved courses', 'Approved Online Courses: Level 2 to Level 8 Diplomas | Platinum Pathway Services', '80 approved diplomas you can study online, from Level 2 certificates to Level 7 and Level 8 diplomas in business, IT, health and social care, education, law and psychology.']);
   return $st->rowCount() > 0;
 }
 

@@ -1,4 +1,4 @@
-/* Muhammad Hilal Global Consultancy — main stylesheet */
+/* Platinum Pathway Services — main stylesheet */
 :root {
   --navy-950: #060e22;
   --navy-900: #0a1630;
@@ -1679,7 +1679,7 @@ h3 { font-weight: 700; letter-spacing: -0.01em; }
 }
 .fx .sp-btn--gold { color: var(--navy-950) !important; } .fx .sp-btn--gold:hover { background: #fff; }
 
-/* ===== MH Assistant (chat helper next to WhatsApp) ===== */
+/* ===== Site assistant (chat helper next to WhatsApp) ===== */
 .mha { font-family: var(--font-body, Inter, sans-serif); }
 .mha-launch { position: fixed; right: 92px; bottom: 22px; z-index: 70; width: 58px; height: 58px; border-radius: 50%; border: 0; cursor: pointer; display: grid; place-items: center; background: linear-gradient(150deg, #16295a, #060e22); box-shadow: 0 10px 26px rgba(6,14,34,.45), 0 0 0 2px rgba(20,184,166,.65); transition: transform .25s; }
 .mha-launch:hover { transform: scale(1.07); }

@@ -59,7 +59,7 @@
   </div>
   <div class="fx2__bottom">
     <div class="container fx__bottom">
-      <span>&copy; <span id="year"><?= gmdate('Y') ?></span> Muhammad Hilal Global Consultancy. All rights reserved.</span>
+      <span>&copy; <span id="year"><?= gmdate('Y') ?></span> Platinum Pathway Services. All rights reserved.</span>
       <nav aria-label="Legal"><a href="/legal">Disclaimer</a><a href="/legal#privacy">Privacy policy</a><a href="#top" class="fx__top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &uarr;</a></nav>
     </div>
   </div>

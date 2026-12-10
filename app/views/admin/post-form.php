@@ -57,7 +57,7 @@
       <label class="ad-label">Publish date <small>(UTC). Set a future date to schedule.</small></label>
       <input type="datetime-local" name="published_at" value="<?= e($dt) ?>">
       <label class="ad-label">Author name</label>
-      <input type="text" name="author_name" value="<?= e($P('author_name')) ?>" placeholder="e.g. Muhammad Hilal">
+      <input type="text" name="author_name" value="<?= e($P('author_name')) ?>" placeholder="e.g. Platinum Pathway Services">
       <div class="ad-publish">
         <button class="ad-btn ad-btn--primary ad-btn--block" type="submit">Save</button>
         <?php if ($pid): ?><a class="ad-btn ad-btn--block" href="/blog/<?= e($P('slug')) ?>?preview=1" target="_blank" rel="noopener">Preview ↗</a><?php endif; ?>
