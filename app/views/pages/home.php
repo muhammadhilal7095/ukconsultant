@@ -131,11 +131,11 @@
           <a class="lux__img" href="/services#scholarships" tabindex="-1" aria-hidden="true"><img src="/assets/img/scholarships.jpg" alt="Notebook and laptop on a desk" loading="lazy"><span class="lux__cat">Study</span></a>
           <div class="lux__body">
             <span class="lux__num">04</span>
-            <h3><a href="/services#scholarships">Scholarships &amp; funding</a></h3>
+            <h3><a href="/services#scholarships">Funded study programs</a></h3>
             <p>Chevening, Commonwealth and university awards you can realistically win.</p>
             <div class="lux__foot">
               <a class="lux__book" href="/contact?service=scholarships">Book a consultation</a>
-              <a class="lux__go" href="/services#scholarships" aria-label="Details about Scholarships &amp; funding"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+              <a class="lux__go" href="/services#scholarships" aria-label="Details about Funded study programs"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
         </article>
