@@ -2218,3 +2218,13 @@ a { color: var(--red-600); }
 .lux__go { display: none; }
 @media (max-width: 1100px) { .lux__img { aspect-ratio: 16/9; } }
 @media (max-width: 600px) { .lux__img { aspect-ratio: 16/9; } .lux h3 { font-size: 1.1rem; } }
+
+/* Nine services: a 3 x 3 grid on desktop */
+@media (min-width: 1101px) {
+  .luxs__grid { grid-template-columns: repeat(3, 1fr); gap: 28px; }
+  .sp-index { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1101px) {
+  .svc-subnav .container { justify-content: center; gap: 2px; }
+  .svc-subnav a { padding: 8px 11px; font-size: .86rem; }
+}

@@ -84,6 +84,7 @@ function ld_faq(array $faqs, string $url): ?array {
 const SERVICES = [
   ['study', 'Studying in the UK', 'University and course shortlisting, applications, personal statements, and CAS and student visa documents.'],
   ['scholarships', 'UK scholarships and funding', 'Finding Chevening, Commonwealth, GREAT and university awards you are eligible for, and help with essays.'],
+  ['research', 'Research and publication support', 'Mentoring for PhD and DBA proposals, dissertations, research methods, data analysis and journal publication.'],
   ['employment', 'Skilled Worker job search', 'Finding UK employers on the register of licensed sponsors, UK-format CVs and interview practice.'],
   ['career', 'UK career coaching', 'One-to-one help with role targeting, CV and LinkedIn, and competency-based interviews.'],
   ['business', 'UK business consultation', 'Company structure, registration steps and a business plan for setting up or expanding in the UK.'],

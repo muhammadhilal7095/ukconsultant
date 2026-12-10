@@ -45,7 +45,7 @@
   <section class="trust" aria-label="Why people choose us">
     <div class="container trust__grid">
       <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg></span><div><b>UK only</b><small>One country, followed closely</small></div></div>
-      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><b>8 services</b><small>Study, jobs, business and visas</small></div></div>
+      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><b>9 services</b><small>Study, research, jobs and business</small></div></div>
       <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span><div><b>Video, WhatsApp, in person</b><small>Mon to Fri, 9:00 to 18:00</small></div></div>
       <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Honest advice</b><small>No false promises or guarantees</small></div></div>
     </div>
@@ -88,7 +88,7 @@
         <span class="luxs__rule" aria-hidden="true"></span>
         <p class="kicker">Our services</p>
         <h2>What we can help with</h2>
-        <p>Eight services, all focused on the UK. Choose one to book a consultation, or open it to read what's included.</p>
+        <p>Nine services, all focused on the UK. Choose one to book a consultation, or open it to read what's included.</p>
       </div>
       <div class="luxs__grid">
         <article class="lux reveal">
@@ -136,6 +136,18 @@
             <div class="lux__foot">
               <a class="lux__book" href="/contact?service=scholarships">Book a consultation</a>
               <a class="lux__go" href="/services#scholarships" aria-label="Details about Funded study programs"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
+            </div>
+          </div>
+        </article>
+        <article class="lux reveal">
+          <a class="lux__img" href="/services#research" tabindex="-1" aria-hidden="true"><img src="/assets/img/research.jpg" alt="Open books and handwritten research notes" loading="lazy"><span class="lux__cat">Research</span></a>
+          <div class="lux__body">
+            <span class="lux__num">09</span>
+            <h3><a href="/services#research">Research &amp; publication</a></h3>
+            <p>Mentoring for PhD proposals, dissertations, research methods and getting your work published in a journal.</p>
+            <div class="lux__foot">
+              <a class="lux__book" href="/contact?service=research">Book a consultation</a>
+              <a class="lux__go" href="/services#research" aria-label="Details about Research &amp; publication"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
             </div>
           </div>
         </article>
@@ -213,6 +225,7 @@
           <a class="path reveal" href="/services#employment"><span class="path__who">Skilled professional</span><span class="path__to">Skilled Worker jobs</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#innovator"><span class="path__who">Entrepreneur</span><span class="path__to">Innovator Founder visa</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#global-talent"><span class="path__who">Senior or award-winning professional</span><span class="path__to">Global Talent visa</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
+          <a class="path reveal" href="/services#research"><span class="path__who">PhD student or researcher</span><span class="path__to">Research &amp; publication</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#career"><span class="path__who">Job seeker</span><span class="path__to">Career coaching</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#business"><span class="path__who">Business owner</span><span class="path__to">Business consultation</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>
           <a class="path reveal" href="/services#immigration"><span class="path__who">Visa applicant</span><span class="path__to">Immigration routes</span><span class="path__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></span></a>

@@ -1,7 +1,7 @@
 <?php $title = 'Pages'; $subtitle = 'Website pages and your own landing pages.'; $actions = '<a class="ad-btn ad-btn--primary" href="/admin/pages/new">+ New page</a>'; include __DIR__ . '/_top.php'; ?>
 <?php
   $DESCS = ['/' => 'Video banner, services, "Why only the UK", FAQ-style guide', '/about' => 'Your story, who you work with, what you will and won\'t do',
-    '/services' => 'All 8 services with details and booking buttons', '/uk-opportunities' => 'Study, work and business routes with GOV.UK links',
+    '/services' => 'All 9 services with details and booking buttons', '/uk-opportunities' => 'Study, work and business routes with GOV.UK links',
     '/career-resources' => 'CV & interview checklists, official websites, FAQ', '/contact' => 'Contact form, details and what happens next',
     '/legal' => 'Disclaimer and privacy policy', '/blog' => 'All articles, topics and search'];
   $cls = fn(int $sc) => $sc >= 85 ? 'good' : ($sc < 60 ? 'bad' : '');

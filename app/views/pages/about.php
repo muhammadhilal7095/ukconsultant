@@ -15,7 +15,7 @@
       <p>A small consultancy that helps people study, work and do business in the UK, and only the UK.</p>
       <ul class="vhero__facts">
         <li><b>UK only</b><span>One country, followed closely</span></li>
-        <li><b>8 services</b><span>Study, work, business and visas</span></li>
+        <li><b>9 services</b><span>Study, research, work, business and visas</span></li>
         <li><b>Regulated advice</b><span>Given by authorised advisers</span></li>
       </ul>
     </div>

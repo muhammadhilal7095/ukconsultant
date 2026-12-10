@@ -44,6 +44,7 @@
           <li><a href="/services#employment">Skilled Worker jobs</a></li>
           <li><a href="/services#business">Business consultation</a></li>
           <li><a href="/services#scholarships">Scholarships</a></li>
+          <li><a href="/services#research">Research &amp; publication</a></li>
           <li><a href="/services#global-talent">Global Talent</a></li>
           <li><a href="/services#immigration">Immigration routes</a></li>
         </ul>

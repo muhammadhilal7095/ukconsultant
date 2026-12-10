@@ -45,6 +45,7 @@
               <option value="employment">UK Skilled Worker Jobs &amp; Employment</option>
               <option value="study">UK Student Visa &amp; Study Abroad</option>
               <option value="scholarships">UK Funded Courses &amp; Scholarships</option>
+              <option value="research">Research &amp; Publication Support</option>
               <option value="innovator">UK Innovator Founder Visa</option>
               <option value="global-talent">UK Global Talent Visa</option>
               <option value="career">UK Career Coaching &amp; Professional Development</option>

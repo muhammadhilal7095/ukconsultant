@@ -12,7 +12,7 @@
       <nav class="vhero__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Our services</span></nav>
       <span class="vhero__rule" aria-hidden="true"></span>
       <h1>What we do</h1>
-      <p>Eight services, all of them UK only. Pick the one closest to your situation, or ask us and we'll point you to the right one.</p>
+      <p>Nine services, all of them UK only. Pick the one closest to your situation, or ask us and we'll point you to the right one.</p>
       <div class="vhero__actions"><a href="/contact?service=general" class="btn btn--primary">Book a consultation</a><a href="#overview" class="btn btn--outline">Browse services</a></div>
       <ul class="vhero__facts vhero__facts--links">
         <li><a href="#study"><b>Study</b><span>University and scholarships</span></a></li>
@@ -39,13 +39,14 @@
         <a class="sp-item reveal" href="#global-talent"><span class="sp-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><span class="sp-item__num">06</span><h3>Global Talent</h3><p>Evidence and endorsement</p><span class="sp-item__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg></span></a>
         <a class="sp-item reveal" href="#career"><span class="sp-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><span class="sp-item__num">07</span><h3>Career coaching</h3><p>CV, LinkedIn and interviews</p><span class="sp-item__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg></span></a>
         <a class="sp-item reveal" href="#immigration"><span class="sp-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></span><span class="sp-item__num">08</span><h3>Immigration</h3><p>Routes and paperwork</p><span class="sp-item__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg></span></a>
+        <a class="sp-item reveal" href="#research"><span class="sp-item__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span><span class="sp-item__num">09</span><h3>Research &amp; publication</h3><p>PhD, dissertations and journals</p><span class="sp-item__go"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M6 13l6 6 6-6"/></svg></span></a>
       </div>
     </div>
   </section>
 
   <nav class="svc-subnav sp-subnav" aria-label="Services">
     <div class="container">
-      <a href="#business">Business consultation</a><a href="#employment">Skilled Worker jobs</a><a href="#study">Studying in the UK</a><a href="#scholarships">Scholarships</a><a href="#innovator">Innovator Founder</a><a href="#global-talent">Global Talent</a><a href="#career">Career coaching</a><a href="#immigration">Immigration</a>
+      <a href="#business">Business consultation</a><a href="#employment">Skilled Worker jobs</a><a href="#study">Studying in the UK</a><a href="#scholarships">Scholarships</a><a href="#innovator">Innovator Founder</a><a href="#global-talent">Global Talent</a><a href="#career">Career coaching</a><a href="#immigration">Immigration</a><a href="#research">Research</a>
     </div>
   </nav>
 
@@ -200,6 +201,25 @@
       </div>
     </div>
   </section>
+  <section class="sp-block" id="research">
+    <div class="container sp-block__grid">
+      <div class="sp-block__media reveal">
+        <img src="/assets/img/research.jpg" alt="Open books and handwritten research notes" loading="lazy">
+        <span class="sp-block__cat">Research</span>
+        <span class="sp-block__num">09</span>
+      </div>
+      <div class="sp-block__text reveal">
+        <div class="sp-block__meta"><span class="sp-block__who">For PhD, DBA and master's students and academics</span></div>
+        <h2>Research &amp; Publication Support</h2>
+        <p class="sp-block__desc">Research goes faster with someone who has done it before. We mentor you from the first idea to a published paper: a proposal supervisors take seriously, methods that fit your question, and a manuscript ready for the right journal. You do the research and the writing; we guide, review and explain.</p>
+        <h4>What we help with</h4>
+        <ul class="sp-list"><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>PhD and DBA research proposals</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Dissertation and thesis planning</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Literature review and research methods</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Data analysis guidance (SPSS, qualitative and mixed methods)</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Journal selection and manuscript preparation</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Responding to reviewer comments</li><li><span><svg viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>Conference abstracts and presentations</li></ul>
+        <div class="sp-get"><b>You'll come away with</b><p>A clear research plan, written feedback on your drafts, and a shortlist of journals or conferences that suit your work.</p></div>
+        <div class="sp-block__actions"><a href="/contact?service=research" class="sp-btn">Book this service</a><a href="#overview" class="sp-back">Back to all services</a></div>
+      </div>
+    </div>
+  </section>
+
 
   <section class="sp-steps">
     <div class="container">
