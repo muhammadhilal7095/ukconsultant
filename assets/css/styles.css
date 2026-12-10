@@ -2404,3 +2404,30 @@ a { color: var(--red-600); }
   .crs-filter .crs-chips { width: 100%; max-width: none; margin: 0; padding: 0; flex-wrap: wrap; overflow: visible; }
   .crs-tools__row--chips { justify-content: flex-start; }
 }
+
+/* ===== Courses list in document style (like the course PDF) ===== */
+.crs-group { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 0 0 6px; margin-bottom: 22px; overflow: hidden; box-shadow: none; }
+.crs-group__head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; padding: 13px 22px; border: 0; border-radius: 0;
+  background: var(--navy-900); color: #fff; cursor: default; }
+.crs-group__head h3 { margin: 0; color: #fff; font-size: .95rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.crs-group__head p { margin: 0; color: #9fb0cc; font-size: .85rem; }
+.crs-group__count { margin-left: auto; padding: 0; background: none; color: var(--gold-400); font-size: .8rem; font-weight: 600; }
+.crs-group__badge, .crs-group__toggle { display: none !important; }
+.crs-list { display: block; columns: 2; column-gap: 0; padding: 6px 0 0; }
+.crs-item { break-inside: avoid; display: flex; align-items: center; gap: 14px; padding: 11px 22px; border: 0 !important; border-bottom: 1px solid #eef1f6 !important; }
+.crs-item:hover { background: var(--bg-soft); }
+.crs-item__no { flex-shrink: 0; width: 26px; font-weight: 800; font-size: .9rem; color: var(--red-600); font-variant-numeric: tabular-nums; }
+.crs-item__name { flex: 1; min-width: 0; font-weight: 500; font-size: .95rem; color: var(--ink); line-height: 1.45; }
+.crs-item__ask { height: 30px; padding: 0 7px; border-color: transparent; background: none; opacity: .55; }
+.crs-item:hover .crs-item__ask { opacity: 1; }
+.crs-item__ask svg { width: 15px; height: 15px; }
+@media (max-width: 900px) { .crs-list { columns: 1; } }
+@media (max-width: 700px) {
+  .crs-group { margin-bottom: 14px; border-radius: 12px; }
+  .crs-group__head { padding: 12px 16px; }
+  .crs-group__head p { flex-basis: 100%; order: 3; }
+  .crs-item { padding: 10px 14px; gap: 10px; }
+  .crs-item__no { width: 22px; font-size: .84rem; }
+  .crs-item__name { font-size: .9rem; }
+  .crs-item__ask { width: 28px; height: 28px; padding: 0; opacity: .7; }
+}

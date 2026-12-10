@@ -241,54 +241,19 @@
   if (y) y.textContent = new Date().getFullYear();
 })();
 
-// Courses page: search, subject and level filters (+ tap-to-open levels on phones)
+// Courses page: search, subject and level filters (every course stays visible until you filter)
 (function () {
   var q = document.getElementById('crs-q');
   if (!q) return;
   var chips = document.querySelectorAll('.crs-chip--lvl');
   var subjChips = document.querySelectorAll('.crs-chip--subj');
-  var subj = 'all';
   var groups = document.querySelectorAll('.crs-group');
   var empty = document.getElementById('crs-empty');
   var result = document.getElementById('crs-result');
-  var phone = window.matchMedia('(max-width: 700px)');
   var level = 'all';
-
-  function setOpen(g, open) {
-    var head = g.querySelector('.crs-group__head');
-    g.classList.toggle('is-open', open);
-    g.classList.toggle('is-closed', !open);
-    head.setAttribute('aria-expanded', open ? 'true' : 'false');
-  }
-  // Phones: each level is a tap-to-open section; desktop: everything open
-  function layout() {
-    Array.prototype.forEach.call(groups, function (g) {
-      var head = g.querySelector('.crs-group__head');
-      if (phone.matches) {
-        head.setAttribute('role', 'button');
-        head.setAttribute('tabindex', '0');
-        setOpen(g, false);
-      } else {
-        head.removeAttribute('role'); head.removeAttribute('tabindex'); head.removeAttribute('aria-expanded');
-        g.classList.remove('is-open', 'is-closed');
-      }
-    });
-    apply();
-  }
-  Array.prototype.forEach.call(groups, function (g) {
-    var head = g.querySelector('.crs-group__head');
-    var t = document.createElement('span');
-    t.className = 'crs-group__toggle';
-    t.setAttribute('aria-hidden', 'true');
-    head.appendChild(t);
-    function toggle() { if (phone.matches) setOpen(g, !g.classList.contains('is-open')); }
-    head.addEventListener('click', toggle);
-    head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
-  });
-
+  var subj = 'all';
   function apply() {
     var term = q.value.trim().toLowerCase();
-    var filtering = term !== '' || subj !== 'all' || level !== 'all';
     var shown = 0;
     Array.prototype.forEach.call(groups, function (g) {
       var okLevel = level === 'all' || g.getAttribute('data-level') === level;
@@ -302,33 +267,25 @@
       g.hidden = count === 0;
       var c = g.querySelector('.crs-group__count');
       if (c) c.textContent = count + (count === 1 ? ' course' : ' courses');
-      if (phone.matches && filtering && count) setOpen(g, true);
       shown += count;
     });
     empty.hidden = shown !== 0;
     if (result) result.innerHTML = 'Showing <b>' + shown + '</b> ' + (shown === 1 ? 'course' : 'courses');
   }
+  function pick(list, c, set) {
+    Array.prototype.forEach.call(list, function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
+    c.classList.add('on');
+    c.setAttribute('aria-pressed', 'true');
+    set(c);
+    apply();
+  }
   Array.prototype.forEach.call(chips, function (c) {
-    c.addEventListener('click', function () {
-      Array.prototype.forEach.call(chips, function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
-      c.classList.add('on');
-      c.setAttribute('aria-pressed', 'true');
-      level = c.getAttribute('data-level');
-      apply();
-    });
+    c.addEventListener('click', function () { pick(chips, c, function (b) { level = b.getAttribute('data-level'); }); });
+  });
+  Array.prototype.forEach.call(subjChips, function (c) {
+    c.addEventListener('click', function () { pick(subjChips, c, function (b) { subj = b.getAttribute('data-subject'); }); });
   });
   q.addEventListener('input', apply);
-  Array.prototype.forEach.call(subjChips, function (c) {
-    c.addEventListener('click', function () {
-      Array.prototype.forEach.call(subjChips, function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
-      c.classList.add('on');
-      c.setAttribute('aria-pressed', 'true');
-      subj = c.getAttribute('data-subject');
-      apply();
-    });
-  });
-  if (phone.addEventListener) phone.addEventListener('change', layout); else phone.addListener(layout);
-  layout();
 })();
 
 // Contact page: "Ask about this course" fills in the message
