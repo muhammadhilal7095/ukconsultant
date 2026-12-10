@@ -1,8 +1,7 @@
-<footer class="footer fx">
-  <div class="container">
-    <div class="fx__cta fx__card">
+<footer class="footer fx fx2">
+  <div class="fx2__band">
+    <div class="container fx__cta">
       <div>
-        <span class="fx__eyebrow">Next step</span>
         <h2>Planning your move to the UK?</h2>
         <p>Tell us about your background and we'll tell you honestly which routes are worth your time.</p>
       </div>
@@ -11,7 +10,8 @@
         <a href="https://wa.me/447442507578" class="fx__wa" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>Chat on WhatsApp</a>
       </div>
     </div>
-
+  </div>
+  <div class="container">
     <div class="fx__grid">
       <div class="fx__brand">
         <a href="/" class="brand">
@@ -59,9 +59,9 @@
         </ul>
       </div>
     </div>
-
-
-    <div class="fx__bottom">
+  </div>
+  <div class="fx2__bottom">
+    <div class="container fx__bottom">
       <span>&copy; <span id="year"><?= gmdate('Y') ?></span> Muhammad Hilal Global Consultancy. All rights reserved.</span>
       <nav aria-label="Legal"><a href="/legal">Disclaimer</a><a href="/legal#privacy">Privacy policy</a><a href="#top" class="fx__top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &uarr;</a></nav>
     </div>
