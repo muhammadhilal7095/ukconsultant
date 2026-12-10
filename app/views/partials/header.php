@@ -10,13 +10,9 @@
 
 <header class="header">
   <div class="container">
-    <a href="/" class="brand" aria-label="Muhammad Hilal Global Consultancy home">
-      <span class="brand__mark">MH</span>
-      <span class="brand__text">
-        <span class="brand__name">MUHAMMAD HILAL</span>
-        <span class="brand__tag">UK Focused</span>
-        <span class="brand__sub">GLOBAL CONSULTANCY</span>
-      </span>
+    <a href="/" class="brand brand--logo" aria-label="Platinum Pathway Services home">
+      <img class="brand__logo" src="/assets/img/logo-mark.png" width="240" height="144" alt="">
+      <span class="brand__text"><span class="brand__name">PLATINUM</span><span class="brand__sub">PATHWAY SERVICES</span></span>
     </a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Main">

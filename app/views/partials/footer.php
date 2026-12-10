@@ -14,10 +14,7 @@
   <div class="container">
     <div class="fx__grid">
       <div class="fx__brand">
-        <a href="/" class="brand">
-          <span class="brand__mark">MH</span>
-          <span class="brand__text"><span class="brand__name">MUHAMMAD HILAL</span><span class="brand__tag">UK Focused</span><span class="brand__sub">GLOBAL CONSULTANCY</span></span>
-        </a>
+        <a href="/" class="brand brand--full" aria-label="Platinum Pathway Services home"><img src="/assets/img/logo-white.png" width="900" height="508" alt="Platinum Pathway Services: Your Education. Our Guidance. A Brighter Future."></a>
         <p>UK study, work and business guidance for people moving to or building a career in the UK.</p>
         <?php require_once __DIR__ . '/social-icons.php';
         $socials = array_filter([['social_linkedin', 'LinkedIn'], ['social_facebook', 'Facebook'], ['social_instagram', 'Instagram'], ['social_youtube', 'YouTube'], ['social_x', 'X']], fn($s2) => $settings[$s2[0]] !== '');

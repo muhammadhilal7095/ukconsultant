@@ -2506,3 +2506,17 @@ a { color: var(--red-600); }
   .fx2 .fx__links a { gap: 8px; font-size: .86rem; }
   .fx2 .fx__links a::before { width: 16px; height: 16px; background-size: 11px; }
 }
+/* ===== Platinum Pathway Services logo ===== */
+.brand--logo { gap: 10px; }
+.brand__logo { display: block; height: 48px; width: auto; flex: none; }
+.brand--logo .brand__text { line-height: 1; }
+.brand--logo .brand__name { font-family: var(--font-head); font-size: 1.32rem; font-weight: 800; letter-spacing: .06em; color: #035d5c; }
+.brand--logo .brand__sub { margin-top: 5px; font-size: .62rem; font-weight: 700; letter-spacing: .26em; color: #035d5c; }
+.brand--full { display: inline-block; margin-bottom: 18px; }
+.brand--full img { display: block; width: 210px; height: auto; }
+@media (max-width: 600px) {
+  .brand__logo { height: 40px; }
+  .brand--logo .brand__name { font-size: 1.12rem; }
+  .brand--logo .brand__sub { font-size: .55rem; letter-spacing: .22em; }
+  .brand--full img { width: 190px; }
+}
