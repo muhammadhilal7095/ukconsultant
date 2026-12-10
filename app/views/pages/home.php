@@ -46,14 +46,26 @@
     <a class="hero__scroll" href="#intro" aria-label="Scroll down"><span></span></a>
   </section>
 
+  <!-- Trust strip -->
+  <section class="trust" aria-label="Why people choose us">
+    <div class="container trust__grid">
+      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15 15 0 0 1 0 20a15 15 0 0 1 0-20z"/></svg></span><div><b>UK only</b><small>One country, followed closely</small></div></div>
+      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><div><b>8 services</b><small>Study, jobs, business and visas</small></div></div>
+      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg></span><div><b>Video, WhatsApp, in person</b><small>Mon to Fri, 9:00 to 18:00</small></div></div>
+      <div class="trust__item reveal"><span class="trust__icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Honest advice</b><small>No false promises or guarantees</small></div></div>
+    </div>
+  </section>
+
   <!-- Intro -->
   <section class="section why2" id="intro">
     <div class="container why2__grid">
       <div class="why2__photo reveal">
         <img src="/assets/img/uk-street-flags.jpg" alt="Union Jack bunting over a London street with a red bus and a black cab" loading="lazy">
+        <div class="why2__badge"><b>Always up to date</b><span>We follow every UK rule change</span></div>
       </div>
 
       <div class="why2__text">
+        <p class="kicker">Why us</p>
         <h2 class="reveal">Why only the UK?</h2>
         <p class="why2__lead reveal">Most consultancies we've come across do Canada, Australia, the UK and half a dozen other countries. We picked one and stuck with it.</p>
         <p class="reveal">The UK system changes too often to follow it part-time. In the last couple of years alone:</p>
@@ -79,6 +91,7 @@
     <div class="container">
       <div class="luxs__head reveal">
         <span class="luxs__rule" aria-hidden="true"></span>
+        <p class="kicker">Our services</p>
         <h2>What we can help with</h2>
         <p>Eight services, all focused on the UK. Choose one to book a consultation, or open it to read what's included.</p>
       </div>
@@ -195,6 +208,7 @@
       <div class="paths__text">
         <div class="reveal">
           <span class="luxs__rule paths__rule" aria-hidden="true"></span>
+          <p class="kicker">Find your route</p>
           <h2>Not sure which one is you?</h2>
           <p>Find the description closest to you and start there. If you fit more than one, that's normal. Plenty of students end up asking about jobs too.</p>
         </div>
@@ -220,6 +234,7 @@
   <section class="section section--photo" style="background-image:url(/assets/img/london-dusk.jpg)">
     <div class="container">
       <div class="section-head section-head--left reveal">
+        <p class="kicker">Our process</p>
         <h2>How it works</h2>
       </div>
       <div class="steps">
@@ -237,6 +252,7 @@
     <div class="container">
       <div class="luxs__head reveal">
         <span class="luxs__rule" aria-hidden="true"></span>
+        <p class="kicker">Guides</p>
         <h2>From the blog</h2>
         <p>Practical guides on studying, working and starting a business in the UK.</p>
       </div>
