@@ -2520,3 +2520,40 @@ a { color: var(--red-600); }
   .brand--logo .brand__sub { font-size: .55rem; letter-spacing: .22em; }
   .brand--full img { width: 190px; }
 }
+/* ===== Responsive header with horizontal logo ===== */
+.brand--logo { flex: none; }
+.brand__img { display: block; height: 50px; width: auto; max-width: none; }
+.tb-short { display: none; }
+.topbar .container { flex-wrap: nowrap; align-items: center; }
+.topbar__tag { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.topbar__right { flex: none; }
+@media (max-width: 1320px) and (min-width: 1181px) { .brand__img { height: 42px; } }
+@media (max-width: 1180px) {
+  .header .container { min-height: 76px; }
+  .brand__img { height: 46px; }
+}
+@media (max-width: 900px) {
+  .topbar__tag { display: none; }
+  .topbar .container { justify-content: center; }
+}
+@media (max-width: 600px) {
+  .topbar .container { justify-content: center; text-align: left; padding-top: 7px; padding-bottom: 7px; }
+  .topbar__right { display: flex; gap: 18px; font-size: .8rem; }
+  .tb-long { display: none; }
+  .tb-short { display: inline; }
+  .header .container { min-height: 66px; }
+  .brand__img { height: 36px; }
+  .nav-toggle { width: 42px; height: 42px; }
+}
+@media (max-width: 360px) { .brand__img { height: 31px; } }
+/* Mobile menu polish */
+.nav-toggle span, .nav-toggle span::before, .nav-toggle span::after { transition: transform .25s, top .25s, background .2s; }
+.nav-toggle[aria-expanded="true"] span { background: transparent; }
+.nav-toggle[aria-expanded="true"] span::before { top: 0; transform: rotate(45deg); }
+.nav-toggle[aria-expanded="true"] span::after { top: 0; transform: rotate(-45deg); }
+@media (max-width: 1180px) {
+  .nav { padding: 6px 24px 22px; max-height: calc(100vh - 110px); overflow-y: auto; }
+  .nav a:not(.btn) { padding: 13px 4px; font-weight: 500; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .nav .btn, .nav .btn:hover { margin-top: 16px; }
+}
+@media (max-width: 600px) { .nav { padding-left: 16px; padding-right: 16px; } }
