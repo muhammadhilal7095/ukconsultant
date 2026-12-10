@@ -2486,3 +2486,23 @@ a { color: var(--red-600); }
 }
 .fx2 .fx__cta.container, .fx2 .fx__bottom.container { padding-left: 24px; padding-right: 24px; }
 @media (max-width: 600px) { .fx2 .fx__cta.container, .fx2 .fx__bottom.container { padding-left: 16px; padding-right: 16px; } }
+/* Footer links: arrow markers, teal accents, hover slide */
+.fx2 h4 { position: relative; border-bottom: 0; padding-bottom: 12px; margin-bottom: 14px; font-size: 1rem; }
+.fx2 h4::after { content: ""; position: absolute; left: 0; bottom: 0; width: 32px; height: 2px; border-radius: 2px; background: #2dd4bf; }
+.fx2 .fx__links li + li { border-top: 1px solid rgba(255,255,255,.05); }
+.fx2 .fx__links a { display: flex; align-items: center; gap: 10px; padding: 9px 0; color: #c9d4e6; font-weight: 500; transition: color .2s, padding-left .2s; }
+.fx2 .fx__links a::before { display: block; content: ""; flex: none; width: 18px; height: 18px; margin: 0; border-radius: 5px; background: rgba(45,212,191,.12) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232dd4bf' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='9 6 15 12 9 18'/%3E%3C/svg%3E") center / 12px no-repeat; transition: background-color .2s; }
+.fx2 .fx__links a:hover { color: #fff; text-decoration: none; padding-left: 4px; }
+.fx2 .fx__links a:hover::before { background-color: rgba(45,212,191,.28); }
+.fx2 .fx__contact li { padding: 4px 0; }
+.fx2 .fx__ic { width: 30px; height: 30px; display: grid; place-items: center; padding: 0; border-radius: 8px; background: rgba(45,212,191,.12); }
+.fx2 .fx__contact li { align-items: center; }
+.fx2 .fx__contact a, .fx2 .fx__contact span:not(.fx__ic) { color: #c9d4e6; }
+.fx2 .fx__contact a:hover { color: #2dd4bf; }
+.fx2 .fx__bottom nav a { position: relative; }
+.fx2 .fx__bottom nav a + a::before { content: ""; position: absolute; left: -12px; top: 50%; transform: translateY(-50%); width: 3px; height: 3px; border-radius: 50%; background: #4b5f82; }
+@media (max-width: 600px) {
+  .fx2 .fx__grid { column-gap: 16px; }
+  .fx2 .fx__links a { gap: 8px; font-size: .86rem; }
+  .fx2 .fx__links a::before { width: 16px; height: 16px; background-size: 11px; }
+}
