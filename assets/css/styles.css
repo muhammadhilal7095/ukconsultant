@@ -2385,3 +2385,22 @@ a { color: var(--red-600); }
 .crs-tools { grid-template-columns: minmax(0, 1fr); }
 .crs-tools__row > * { min-width: 0; }
 @media (max-width: 700px) { .crs-chips { flex: 1 1 100%; max-width: calc(100% + 24px); } }
+
+/* Courses finder: visible subject and level buttons, each with a label */
+.crs-filter { display: flex; align-items: flex-start; gap: 14px; min-width: 0; }
+.crs-filter__label { flex-shrink: 0; width: 64px; padding-top: 8px; font-size: .74rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+.crs-filter .crs-chips { flex: 1; min-width: 0; }
+.crs-chip b { margin-left: 4px; font-weight: 600; color: var(--muted); }
+.crs-chip.on b { color: var(--gold-400); }
+.crs-chip--subj.on { background: var(--red-600); border-color: var(--red-600); }
+.crs-chip--subj.on b { color: #d5f5ef; }
+.crs-tools__row--chips { justify-content: flex-end; }
+@media (min-width: 701px) {
+  .crs-tools { position: static; }
+}
+@media (max-width: 700px) {
+  .crs-filter { flex-direction: column; gap: 6px; }
+  .crs-filter__label { width: auto; padding-top: 0; }
+  .crs-filter .crs-chips { width: 100%; max-width: none; margin: 0; padding: 0; flex-wrap: wrap; overflow: visible; }
+  .crs-tools__row--chips { justify-content: flex-start; }
+}

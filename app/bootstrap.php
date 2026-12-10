@@ -4,7 +4,7 @@ declare(strict_types=1);
 define('ROOT', dirname(__DIR__));
 define('APP', __DIR__);
 define('UPLOAD_DIR', ROOT . '/uploads');
-define('ASSET_VERSION', '56');
+define('ASSET_VERSION', '57');
 
 if (!is_file(ROOT . '/config.php')) { require APP . '/setup.php'; }
 require ROOT . '/config.php';

@@ -245,8 +245,9 @@
 (function () {
   var q = document.getElementById('crs-q');
   if (!q) return;
-  var subject = document.getElementById('crs-subject');
-  var chips = document.querySelectorAll('.crs-chip');
+  var chips = document.querySelectorAll('.crs-chip--lvl');
+  var subjChips = document.querySelectorAll('.crs-chip--subj');
+  var subj = 'all';
   var groups = document.querySelectorAll('.crs-group');
   var empty = document.getElementById('crs-empty');
   var result = document.getElementById('crs-result');
@@ -287,7 +288,6 @@
 
   function apply() {
     var term = q.value.trim().toLowerCase();
-    var subj = subject ? subject.value : 'all';
     var filtering = term !== '' || subj !== 'all' || level !== 'all';
     var shown = 0;
     Array.prototype.forEach.call(groups, function (g) {
@@ -318,7 +318,15 @@
     });
   });
   q.addEventListener('input', apply);
-  if (subject) subject.addEventListener('change', apply);
+  Array.prototype.forEach.call(subjChips, function (c) {
+    c.addEventListener('click', function () {
+      Array.prototype.forEach.call(subjChips, function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
+      c.classList.add('on');
+      c.setAttribute('aria-pressed', 'true');
+      subj = c.getAttribute('data-subject');
+      apply();
+    });
+  });
   if (phone.addEventListener) phone.addEventListener('change', layout); else phone.addListener(layout);
   layout();
 })();
