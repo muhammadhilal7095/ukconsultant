@@ -241,7 +241,7 @@
   if (y) y.textContent = new Date().getFullYear();
 })();
 
-// Courses page: search, subject and level filters
+// Courses page: search, subject and level filters (+ tap-to-open levels on phones)
 (function () {
   var q = document.getElementById('crs-q');
   if (!q) return;
@@ -250,10 +250,45 @@
   var groups = document.querySelectorAll('.crs-group');
   var empty = document.getElementById('crs-empty');
   var result = document.getElementById('crs-result');
+  var phone = window.matchMedia('(max-width: 700px)');
   var level = 'all';
+
+  function setOpen(g, open) {
+    var head = g.querySelector('.crs-group__head');
+    g.classList.toggle('is-open', open);
+    g.classList.toggle('is-closed', !open);
+    head.setAttribute('aria-expanded', open ? 'true' : 'false');
+  }
+  // Phones: each level is a tap-to-open section; desktop: everything open
+  function layout() {
+    Array.prototype.forEach.call(groups, function (g) {
+      var head = g.querySelector('.crs-group__head');
+      if (phone.matches) {
+        head.setAttribute('role', 'button');
+        head.setAttribute('tabindex', '0');
+        setOpen(g, false);
+      } else {
+        head.removeAttribute('role'); head.removeAttribute('tabindex'); head.removeAttribute('aria-expanded');
+        g.classList.remove('is-open', 'is-closed');
+      }
+    });
+    apply();
+  }
+  Array.prototype.forEach.call(groups, function (g) {
+    var head = g.querySelector('.crs-group__head');
+    var t = document.createElement('span');
+    t.className = 'crs-group__toggle';
+    t.setAttribute('aria-hidden', 'true');
+    head.appendChild(t);
+    function toggle() { if (phone.matches) setOpen(g, !g.classList.contains('is-open')); }
+    head.addEventListener('click', toggle);
+    head.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } });
+  });
+
   function apply() {
     var term = q.value.trim().toLowerCase();
     var subj = subject ? subject.value : 'all';
+    var filtering = term !== '' || subj !== 'all' || level !== 'all';
     var shown = 0;
     Array.prototype.forEach.call(groups, function (g) {
       var okLevel = level === 'all' || g.getAttribute('data-level') === level;
@@ -265,6 +300,9 @@
         if (ok) count++;
       });
       g.hidden = count === 0;
+      var c = g.querySelector('.crs-group__count');
+      if (c) c.textContent = count + (count === 1 ? ' course' : ' courses');
+      if (phone.matches && filtering && count) setOpen(g, true);
       shown += count;
     });
     empty.hidden = shown !== 0;
@@ -281,6 +319,8 @@
   });
   q.addEventListener('input', apply);
   if (subject) subject.addEventListener('change', apply);
+  if (phone.addEventListener) phone.addEventListener('change', layout); else phone.addListener(layout);
+  layout();
 })();
 
 // Contact page: "Ask about this course" fills in the message

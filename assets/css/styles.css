@@ -2345,3 +2345,43 @@ a { color: var(--red-600); }
   .crs-group__head { padding: 16px 18px; }
   .crs-group__count { display: none; }
 }
+
+/* Courses: meta line wraps cleanly */
+.crs-item__meta { display: block; }
+.crs-item__meta i { display: inline-block; vertical-align: middle; margin: 0 6px 2px; }
+
+/* Courses on phones: compact, one tap per level */
+.crs-group__toggle { display: none; }
+@media (max-width: 700px) {
+  .crs-guide { display: none; }
+  .crs-intro { margin-bottom: 28px; }
+  .crs-intro__text .lead { font-size: 1rem; }
+  .crs-stats { margin-top: 24px; }
+  .crs-stats li { padding: 12px 16px; }
+  .crs-stats b { font-size: 1.1rem; }
+  .crs-tools { padding: 12px; gap: 10px; }
+  .crs-chips { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -12px; padding: 0 12px 2px; -webkit-overflow-scrolling: touch; }
+  .crs-chips::-webkit-scrollbar { display: none; }
+  .crs-chip { flex-shrink: 0; }
+  .crs-tools__row--chips { gap: 8px; }
+  .crs-group { margin-bottom: 10px; border-radius: 14px; }
+  .crs-group__head { cursor: pointer; padding: 14px 16px; gap: 12px; -webkit-tap-highlight-color: transparent; }
+  .crs-group__badge { width: 40px; height: 40px; font-size: .92rem; }
+  .crs-group__head h3 { font-size: 1.02rem; }
+  .crs-group__head p { font-size: .82rem; }
+  .crs-group__count { display: inline-block; margin-left: auto; font-size: .74rem; padding: 3px 10px; }
+  .crs-group__toggle { display: grid; place-items: center; flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: var(--bg-soft); transition: transform .25s; }
+  .crs-group__toggle::before { content: ""; width: 7px; height: 7px; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: translateY(-2px) rotate(45deg); }
+  .crs-group.is-open .crs-group__toggle { transform: rotate(180deg); }
+  .crs-group.is-closed .crs-list { display: none; }
+  .crs-group.is-closed .crs-group__head { border-bottom: 0; }
+  .crs-item { padding: 13px 16px; gap: 12px; }
+  .crs-item__name { font-size: .93rem; }
+  .crs-item__ask { width: 34px; height: 34px; padding: 0; justify-content: center; }
+  .crs-item:hover .crs-item__ask { padding: 0; }
+  .crs-item:hover .crs-item__ask span { max-width: 0; margin: 0; }
+  .crs-steps li { padding: 22px 20px; }
+}
+.crs-tools { grid-template-columns: minmax(0, 1fr); }
+.crs-tools__row > * { min-width: 0; }
+@media (max-width: 700px) { .crs-chips { flex: 1 1 100%; max-width: calc(100% + 24px); } }
