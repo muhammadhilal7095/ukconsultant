@@ -18,11 +18,6 @@
           <a href="/contact" class="btn btn--primary btn--shine">Book a consultation</a>
           <a href="/services" class="btn btn--outline">See what we do</a>
         </div>
-        <ul class="hero__ways hero__in" style="--d:1.2s">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>Video call</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 21l2.2-5.2A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</li>
-          <li><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V7l7-4 7 4v14"/><path d="M9 21v-6h6v6"/></svg>At our office</li>
-        </ul>
       </div>
       <div class="hero__card">
         <div class="hero__card-head">
