@@ -241,40 +241,46 @@
   if (y) y.textContent = new Date().getFullYear();
 })();
 
-// Courses page: search box and level filter
+// Courses page: search, subject and level filters
 (function () {
   var q = document.getElementById('crs-q');
   if (!q) return;
+  var subject = document.getElementById('crs-subject');
   var chips = document.querySelectorAll('.crs-chip');
   var groups = document.querySelectorAll('.crs-group');
   var empty = document.getElementById('crs-empty');
+  var result = document.getElementById('crs-result');
   var level = 'all';
   function apply() {
     var term = q.value.trim().toLowerCase();
+    var subj = subject ? subject.value : 'all';
     var shown = 0;
     Array.prototype.forEach.call(groups, function (g) {
       var okLevel = level === 'all' || g.getAttribute('data-level') === level;
       var count = 0;
       Array.prototype.forEach.call(g.querySelectorAll('.crs-item'), function (it) {
-        var ok = okLevel && (!term || it.getAttribute('data-name').indexOf(term) !== -1);
+        var ok = okLevel && (subj === 'all' || it.getAttribute('data-subject') === subj) &&
+          (!term || it.getAttribute('data-name').indexOf(term) !== -1);
         it.hidden = !ok;
         if (ok) count++;
       });
       g.hidden = count === 0;
-      if (count) g.classList.add('visible');
       shown += count;
     });
     empty.hidden = shown !== 0;
+    if (result) result.innerHTML = 'Showing <b>' + shown + '</b> ' + (shown === 1 ? 'course' : 'courses');
   }
   Array.prototype.forEach.call(chips, function (c) {
     c.addEventListener('click', function () {
-      Array.prototype.forEach.call(chips, function (x) { x.classList.remove('on'); });
+      Array.prototype.forEach.call(chips, function (x) { x.classList.remove('on'); x.setAttribute('aria-pressed', 'false'); });
       c.classList.add('on');
+      c.setAttribute('aria-pressed', 'true');
       level = c.getAttribute('data-level');
       apply();
     });
   });
   q.addEventListener('input', apply);
+  if (subject) subject.addEventListener('change', apply);
 })();
 
 // Contact page: "Ask about this course" fills in the message
