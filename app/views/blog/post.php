@@ -10,7 +10,7 @@
         <h1><?= e($post['title']) ?></h1>
         <?php if ($post['excerpt']): ?><p class="bp-lead"><?= e($post['excerpt']) ?></p><?php endif; ?>
         <div class="bp-meta">
-          <span class="bp-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
+          <span class="bp-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" width="240" height="144" decoding="async" loading="lazy" alt="" style="width:76%;height:auto"></span>
           <div>
             <b><?= e($post['author_name'] ?: $site['name']) ?></b>
             <span><time datetime="<?= e($seo['publishedTime']) ?>"><?= e(format_date($post['published_at'])) ?></time><?php if ($updated): ?> · Updated <time datetime="<?= e($seo['modifiedTime']) ?>"><?= e(format_date($post['updated_at'])) ?></time><?php endif; ?> · <?= $readMins ?> min read</span>
@@ -43,7 +43,7 @@
         <?php endif; ?>
 
         <div class="bp-author">
-          <span class="bp-author__av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
+          <span class="bp-author__av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" width="240" height="144" decoding="async" loading="lazy" alt="" style="width:76%;height:auto"></span>
           <div>
             <small>Written by</small>
             <b><?= e($post['author_name'] ?: $site['name']) ?></b>

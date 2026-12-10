@@ -48,7 +48,7 @@ function ld_organization(): array {
     'image' => abs_url($s['default_og_image']),
     'email' => or_null($s['contact_email']),
     'telephone' => or_null($s['contact_phone']),
-    'description' => 'UK-focused consultancy for studying, working and starting a business in the United Kingdom: university applications, fully funded programmes, Skilled Worker job search, career coaching, business setup and visa route guidance.',
+    'description' => 'Education consultancy in Manchester, UK, for studying, working and starting a business in the United Kingdom: university admission guidance, fully funded programmes, research and publication support, Skilled Worker job search, career coaching, business setup and visa route guidance.',
     'areaServed' => ['@type' => 'Country', 'name' => 'United Kingdom'],
     'address' => $hasAddress ? ['@type' => 'PostalAddress', 'streetAddress' => or_null($s['address_street']), 'addressLocality' => or_null($s['address_city']),
       'postalCode' => or_null($s['address_postcode']), 'addressCountry' => $s['address_country'] ?: 'GB'] : null,
@@ -80,6 +80,22 @@ function ld_faq(array $faqs, string $url): ?array {
   return ['@context' => 'https://schema.org', '@type' => 'FAQPage', '@id' => abs_url($url) . '#faq', 'mainEntity' => $q];
 }
 
+// ---------- Individual service pages (/services/<slug>) ----------
+function service_pages(): array {
+  static $list = null;
+  if ($list === null) $list = json_decode((string) file_get_contents(APP . '/services.json'), true) ?: [];
+  return $list;
+}
+function service_by(string $key, string $value): ?array {
+  foreach (service_pages() as $s) if ($s[$key] === $value) return $s;
+  return null;
+}
+function service_url(string $anchor): string {
+  $s = service_by('anchor', $anchor);
+  return $s ? '/services/' . $s['slug'] : '/services#' . $anchor;
+}
+function jpg_of(string $img): string { return preg_replace('/\.webp$/', '.jpg', $img); }
+
 // ---------- Content for built-in pages ----------
 const SERVICES = [
   ['study', 'Studying in the UK', 'University and course shortlisting, applications, personal statements, and CAS and student visa documents.'],
@@ -96,18 +112,33 @@ const RESOURCE_FAQ = [
   ['q' => 'Can you guarantee me a UK job or visa?', 'a' => 'No. Nobody can honestly guarantee a job, visa, admission or fully funded place. Decisions are made by employers, universities, funding bodies and the UK Home Office. We help you make the strongest application you can.'],
   ['q' => 'Do you provide immigration advice?', 'a' => 'We give general information about UK routes and help you prepare. Regulated immigration advice is only given by qualified, authorised advisers, and we will always tell you which kind of help you are getting.'],
   ['q' => 'Can you help me find a sponsored job?', 'a' => 'We help with your job search plan, finding employers on the official register of licensed sponsors, your CV and interview practice. The employer always makes the hiring decision.'],
-  ['q' => 'How do consultations work?', 'a' => 'By video call, WhatsApp or in person. We start by understanding your background and goals, then go through your options and next steps.'],
+  ['q' => 'How do consultations work?', 'a' => 'Send us a message through the contact form or WhatsApp and we will arrange a time to talk. We start by understanding your background and goals, then go through your options and next steps.'],
   ['q' => 'Which service should I start with?', 'a' => 'If you are unsure, book a general consultation. We will look at your profile and suggest where to begin.'],
+];
+// General questions for the /faq page
+const GENERAL_FAQ = [
+  ['q' => 'What does Platinum Pathway Services do?', 'a' => 'We are an education consultancy based in Manchester, UK. We help students apply to UK universities and fully funded programmes, help professionals find sponsored jobs, and help founders and businesses set up in the UK. We also support PhD and DBA research and publication.'],
+  ['q' => 'Where are you based?', 'a' => 'Our office is in Manchester, United Kingdom. We work with clients across the UK and with international students and professionals applying from abroad.'],
+  ['q' => 'Do you work with international students?', 'a' => 'Yes. Many of our clients are applying from outside the UK. We help with university choice, applications, personal statements and the documents needed for a Student visa.'],
+  ...RESOURCE_FAQ,
+  ['q' => 'How quickly will you reply?', 'a' => 'Our office hours are Monday to Friday, 9:00 to 18:00 UK time. Messages sent through the contact form or WhatsApp are answered during those hours.'],
 ];
 // Largest image on each page: preloaded so it appears faster (Core Web Vitals: LCP)
 const PRELOAD = [
-  '/' => '/assets/img/hero-video-poster.jpg', '/about' => '/assets/img/about-video-poster.jpg', '/services' => '/assets/img/services-video-poster.jpg',
-  '/uk-opportunities' => '/assets/img/hero-video-poster.jpg', '/career-resources' => '/assets/img/resources-video-poster.jpg',
-  '/contact' => '/assets/img/contact-video-poster.jpg', '/blog' => '/assets/img/resources-video-poster.jpg', '/courses' => '/assets/img/students-group.jpg',
+  '/' => '/assets/img/hero-video-poster.webp', '/about' => '/assets/img/about-video-poster.webp', '/services' => '/assets/img/services-video-poster.webp',
+  '/uk-opportunities' => '/assets/img/hero-video-poster.webp', '/career-resources' => '/assets/img/resources-video-poster.webp',
+  '/contact' => '/assets/img/contact-video-poster.webp', '/blog' => '/assets/img/resources-video-poster.webp', '/courses' => '/assets/img/students-group.webp',
 ];
 const BUILT_IN_PAGES = [
   ['/', 'Home'], ['/about', 'About us'], ['/services', 'Our services'], ['/uk-opportunities', 'UK opportunities'],
   ['/career-resources', 'Career resources'], ['/contact', 'Contact'], ['/legal', 'Disclaimer & privacy'], ['/blog', 'Blog'], ['/courses', 'Approved courses'],
+  ['/faq', 'FAQ'], ['/terms', 'Terms and conditions'],
+];
+// SEO rows for built-in pages added after the database was first imported
+const SEED_PAGES = [
+  ['/courses', 9, 'Approved courses', 'Approved Online Courses: Level 2 to Level 8 Diplomas | Platinum Pathway Services', '80 approved diplomas you can study online, from Level 2 certificates to Level 7 and Level 8 diplomas in business, IT, health and social care, education, law and psychology.'],
+  ['/faq', 10, 'FAQ', 'FAQ: Education Consultancy and UK Study Questions | Platinum Pathway Services', 'Answers to common questions about our education consultancy: university admissions, fully funded programmes, sponsored jobs, visas, fees and how consultations work.'],
+  ['/terms', 11, 'Terms and conditions', 'Terms and Conditions | Platinum Pathway Services', 'The terms that apply when you use the Platinum Pathway Services website and our education, career and business consultancy services.'],
 ];
 
 // ---------- Build the $seo array every public view receives ----------
@@ -153,8 +184,9 @@ function seo_seed_pages(): bool {
   if ($done) return false;
   $done = true;
   $st = db()->prepare('INSERT IGNORE INTO seo_pages (path, sort, label, title, description) VALUES (?, ?, ?, ?, ?)');
-  $st->execute(['/courses', 9, 'Approved courses', 'Approved Online Courses: Level 2 to Level 8 Diplomas | Platinum Pathway Services', '80 approved diplomas you can study online, from Level 2 certificates to Level 7 and Level 8 diplomas in business, IT, health and social care, education, law and psychology.']);
-  return $st->rowCount() > 0;
+  $added = 0;
+  foreach (SEED_PAGES as $p) { $st->execute($p); $added += $st->rowCount(); }
+  return $added > 0;
 }
 
 function seo_for_builtin(string $path, string $label = ''): array {
@@ -165,7 +197,7 @@ function seo_for_builtin(string $path, string $label = ''): array {
     $items = [];
     foreach (SERVICES as $i => $sv) {
       $items[] = ['@type' => 'ListItem', 'position' => $i + 1, 'item' => ['@type' => 'Service', 'name' => $sv[1], 'description' => $sv[2],
-        'url' => abs_url('/services#' . $sv[0]), 'provider' => ['@id' => site_url() . '/#organization'], 'areaServed' => ['@type' => 'Country', 'name' => 'United Kingdom']]];
+        'url' => abs_url(service_url($sv[0])), 'provider' => ['@id' => site_url() . '/#organization'], 'areaServed' => ['@type' => 'Country', 'name' => 'United Kingdom']]];
     }
     $extra[] = ['@context' => 'https://schema.org', '@type' => 'ItemList', 'name' => 'Our services', 'itemListElement' => $items];
   }
@@ -198,6 +230,9 @@ function sitemap_xml(): string {
   foreach (rows('SELECT path, updated_at, noindex, og_image FROM seo_pages ORDER BY sort') as $r) {
     if (!(int) $r['noindex']) $urls[] = ['loc' => abs_url($r['path']), 'lastmod' => to_iso($r['updated_at']), 'priority' => $r['path'] === '/' ? '1.0' : '0.8',
       'images' => $imgs(array_merge([$r['og_image']], $pageImages[$r['path']] ?? []))];
+  }
+  foreach (service_pages() as $sv) {
+    $urls[] = ['loc' => abs_url('/services/' . $sv['slug']), 'lastmod' => gmdate('Y-m-d', (int) filemtime(APP . '/services.json')), 'priority' => '0.8', 'images' => $imgs([jpg_of($sv['image'])])];
   }
   foreach (rows("SELECT slug, updated_at, hero_image FROM pages WHERE status = 'published' AND noindex = 0") as $p) {
     $urls[] = ['loc' => abs_url('/' . $p['slug']), 'lastmod' => to_iso($p['updated_at']), 'priority' => '0.7', 'images' => $imgs([$p['hero_image']])];
@@ -245,7 +280,9 @@ function llms_txt(): string {
     . '- [UK opportunities](' . abs_url('/uk-opportunities') . "): overview of study, work, talent and business routes with official GOV.UK links\n"
     . '- [Career resources](' . abs_url('/career-resources') . "): UK CV, interview and document checklists, official websites, FAQ\n"
     . '- [Approved courses](' . abs_url('/courses') . "): 80 online diplomas from Level 2 to Level 8 in business, IT, health and social care, education, law and psychology\n"
-    . '- [About](' . abs_url('/about') . ")\n- [Contact](" . abs_url('/contact') . ")\n";
+    . '- [FAQ](' . abs_url('/faq') . ")\n- [About](" . abs_url('/about') . ")\n- [Contact](" . abs_url('/contact') . ")\n";
+  $out .= "\n## Services\n";
+  foreach (service_pages() as $sv) $out .= '- [' . $sv['label'] . '](' . abs_url('/services/' . $sv['slug']) . '): ' . $sv['description'] . "\n";
   foreach ($pages as $p) $out .= '- [' . $p['title'] . '](' . abs_url('/' . $p['slug']) . ')' . ($p['subtitle'] ? ': ' . $p['subtitle'] : '') . "\n";
   $out .= "\n## Blog\n";
   foreach ($posts as $p) $out .= '- [' . $p['title'] . '](' . abs_url('/blog/' . $p['slug']) . '): ' . $p['excerpt'] . "\n";

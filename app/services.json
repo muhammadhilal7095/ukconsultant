@@ -1,0 +1,329 @@
+[
+  {
+    "slug": "uk-university-admissions",
+    "anchor": "study",
+    "name": "Study in the UK",
+    "label": "University admission guidance",
+    "title": "UK University Admission Guidance | Platinum Pathway Services",
+    "description": "Education consultancy for students who want to study in the UK: university and course shortlists, application and personal statement support, and CAS and visa documents.",
+    "h1": "University admission guidance for studying in the UK",
+    "kicker": "For students",
+    "image": "/assets/img/study.webp",
+    "imageAlt": "Students studying together in a UK university library",
+    "intro": [
+      "League tables tell you which universities are well known. They don't tell you whether a course suits you, what it costs to live in that city, or how likely you are to get an offer. That's where most applicants need help.",
+      "We work with undergraduate and postgraduate applicants, from home and abroad. We help you build a realistic shortlist, put together a strong application and personal statement, and get your CAS and Student visa documents ready once you have an offer."
+    ],
+    "who": [
+      "You want to study an undergraduate or master's degree in the UK",
+      "You're an international student applying from overseas",
+      "You're not sure which universities or courses match your grades and budget",
+      "You have an offer and need to get your CAS and visa documents in order"
+    ],
+    "help": ["UK university selection", "Course selection guidance", "University admission applications", "Personal statement review", "Student visa guidance", "Application documentation support"],
+    "outcome": "A university shortlist, a reviewed personal statement and a checklist of visa documents.",
+    "steps": [
+      ["Tell us about you", "Your grades, the subject you want to study, your budget and when you want to start."],
+      ["Build the shortlist", "We suggest universities and courses that fit, and explain the entry requirements and living costs for each."],
+      ["Apply", "We help you prepare each application and review your personal statement before you submit."],
+      ["Get ready to travel", "Once you have an offer, we go through your CAS and the documents your Student visa application needs."]
+    ],
+    "faqs": [
+      ["Can you guarantee me a place at a UK university?", "No. Universities make their own admission decisions, and the Home Office decides visas. What we can do is help you apply to courses that match your profile and make each application as strong as possible."],
+      ["Do you help with both undergraduate and postgraduate applications?", "Yes. We help with undergraduate applications, taught master's courses and research degrees. For PhD proposals, our research and publication service goes into more depth."],
+      ["When should I start preparing?", "Ideally 9 to 12 months before your course starts. Popular courses fill early, and you need time for English tests, references and, later, your visa."]
+    ],
+    "related": ["fully-funded-programmes", "research-and-publication", "uk-immigration-routes"]
+  },
+  {
+    "slug": "fully-funded-programmes",
+    "anchor": "scholarships",
+    "name": "Fully funded programmes",
+    "label": "Fully funded programmes",
+    "title": "Fully Funded Programmes in the UK | Platinum Pathway Services",
+    "description": "Find the UK fully funded programmes and university awards you're actually eligible for, with help on deadlines, application essays and references.",
+    "h1": "Help finding and applying for fully funded programmes in the UK",
+    "kicker": "For students & professionals",
+    "image": "/assets/img/scholarships.webp",
+    "imageAlt": "Notebook and laptop on a desk while preparing a funding application",
+    "intro": [
+      "Fully funded programmes are competitive, and most applicants lose out because they apply to the wrong ones. Each award has its own rules on nationality, work experience, subject and course start date.",
+      "We look at your background, match you to the programmes you genuinely qualify for, and then work on your essays and references with you so each application says something specific."
+    ],
+    "who": [
+      "You want to study in the UK but can't cover the full cost yourself",
+      "You're looking at government, university or charity funding",
+      "You've applied before without success and want to know why",
+      "You need help writing application essays that stand out"
+    ],
+    "help": ["UK fully funded programme opportunities", "Fully funded study options", "University funding opportunities", "Professional training courses", "Application guidance for funded programmes"],
+    "outcome": "A list of fully funded programmes you qualify for, with deadlines, and edited application essays.",
+    "steps": [
+      ["Check eligibility", "We go through your nationality, qualifications and experience against each programme's rules."],
+      ["Plan deadlines", "You get a list of programmes that fit, with closing dates in order, so nothing is missed."],
+      ["Write the application", "We review your essays and help you brief your referees."],
+      ["Prepare for interview", "If a programme interviews applicants, we help you practise."]
+    ],
+    "faqs": [
+      ["Do you award funding yourselves?", "No. Funding decisions are made by the government, universities or organisations that run each programme. We help you find the right ones and apply well."],
+      ["When do most fully funded programmes close?", "Many close 9 to 12 months before the course starts, often in the autumn of the year before. That's why it helps to start early."],
+      ["Can you write my application essays for me?", "No, and you wouldn't want us to: panels look for your own voice. We help you plan, give detailed feedback and edit your drafts."]
+    ],
+    "related": ["uk-university-admissions", "research-and-publication", "career-coaching"]
+  },
+  {
+    "slug": "skilled-worker-jobs",
+    "anchor": "employment",
+    "name": "Skilled Worker jobs",
+    "label": "Skilled Worker jobs",
+    "title": "Skilled Worker Jobs and Sponsored Job Search | Platinum Pathway Services",
+    "description": "Find UK employers who hold a sponsor licence in your field, get a UK-format CV, and prepare for interviews for Skilled Worker visa jobs.",
+    "h1": "Finding a UK employer who can sponsor your Skilled Worker visa",
+    "kicker": "For skilled professionals",
+    "image": "/assets/img/employment.webp",
+    "imageAlt": "Professional in a suit preparing for a UK job interview",
+    "intro": [
+      "To get a Skilled Worker visa you need a job offer from a UK employer that holds a sponsor licence, in an eligible role and at the right salary. Most applications fail long before the visa stage, at the job search.",
+      "We go through the Home Office register of licensed sponsors with you, find employers in your field, and rewrite your CV the way UK recruiters expect to see it."
+    ],
+    "who": [
+      "You're a qualified professional looking for a sponsored job in the UK",
+      "You've applied to many jobs without replies",
+      "You don't know which employers can sponsor visas in your field",
+      "You need a CV and cover letter written for UK recruiters"
+    ],
+    "help": ["UK job search assistance", "Skilled Worker route information", "CV and cover letter preparation", "Interview preparation", "Employer and vacancy research"],
+    "outcome": "A UK-format CV, a target list of employers who can sponsor you, and interview practice.",
+    "steps": [
+      ["Review your profile", "We check your role, experience and salary level against the Skilled Worker rules."],
+      ["Target employers", "We search the register of licensed sponsors for employers in your field and location."],
+      ["Fix your CV", "You get a UK-format CV and a cover letter you can adapt for each application."],
+      ["Prepare for interviews", "We practise competency questions the way UK employers ask them."]
+    ],
+    "faqs": [
+      ["Can you get me a job in the UK?", "No consultant can promise a job. Employers decide who they hire. We help you target the right employers and present yourself well, which is where most applicants fall short."],
+      ["What is a licensed sponsor?", "An employer approved by the Home Office to sponsor overseas workers. The register of licensed sponsors is published on GOV.UK and updated regularly."],
+      ["What salary does a Skilled Worker job need?", "There is a general salary threshold plus a minimum for each occupation, and both change from time to time. We check the current figures on GOV.UK for your role."]
+    ],
+    "related": ["career-coaching", "uk-immigration-routes", "global-talent-visa"]
+  },
+  {
+    "slug": "career-coaching",
+    "anchor": "career",
+    "name": "Career coaching",
+    "label": "Career coaching",
+    "title": "UK Career Coaching, CV and Interview Help | Platinum Pathway Services",
+    "description": "One-to-one UK career coaching: which roles to target, a rewritten CV and LinkedIn profile, and practice for competency-based interviews.",
+    "h1": "Career coaching for the UK job market",
+    "kicker": "For job seekers",
+    "image": "/assets/img/career.webp",
+    "imageAlt": "Young professional getting ready for a UK job interview",
+    "intro": [
+      "Sometimes the problem isn't the visa, it's the job search. A CV that works at home can be ignored in the UK, and UK interviews lean heavily on competency questions.",
+      "We work with you one to one on which roles to target, how your CV and LinkedIn come across, and how to answer interview questions with clear examples."
+    ],
+    "who": [
+      "You're new to the UK job market",
+      "You're changing career or returning to work",
+      "You get interviews but not offers",
+      "You want your CV and LinkedIn to match UK expectations"
+    ],
+    "help": ["Career counselling", "CV and LinkedIn development", "Job application support", "Interview preparation", "Professional skills development"],
+    "outcome": "A rewritten CV and LinkedIn profile, and practised answers for UK-style interviews.",
+    "steps": [
+      ["Talk it through", "We look at your experience, goals and the roles you've applied for so far."],
+      ["Choose targets", "We agree which job titles and sectors to focus on."],
+      ["Rewrite", "We rework your CV and LinkedIn profile around results UK recruiters look for."],
+      ["Practise", "Mock interviews with feedback on structure, examples and delivery."]
+    ],
+    "faqs": [
+      ["How is a UK CV different?", "It's usually two pages, without a photo, date of birth or marital status, and it leads with achievements rather than duties."],
+      ["Do you coach people already living in the UK?", "Yes. Many clients are already here on another visa or are UK residents changing career."],
+      ["Are sessions online?", "Yes. We can work with you wherever you are."]
+    ],
+    "related": ["skilled-worker-jobs", "fully-funded-programmes", "business-consultation"]
+  },
+  {
+    "slug": "business-consultation",
+    "anchor": "business",
+    "name": "Business consultation",
+    "label": "Business consultation",
+    "title": "UK Business Setup Consultation | Platinum Pathway Services",
+    "description": "Guidance on opening or moving a business to the UK: choosing a company structure, registering, and writing a business plan that holds up with banks and investors.",
+    "h1": "Business consultation for setting up in the UK",
+    "kicker": "For business owners & entrepreneurs",
+    "image": "/assets/img/business.webp",
+    "imageAlt": "Two colleagues celebrating a business milestone in an office",
+    "intro": [
+      "Opening a UK company is quick on paper. Getting the structure, tax registrations and business plan right takes longer, and mistakes early on are expensive to undo.",
+      "Whether you're starting from scratch, moving an existing business or expanding into the UK market, we help with the groundwork and a business plan that holds up when a bank or investor reads it."
+    ],
+    "who": [
+      "You want to start a company in the UK",
+      "You run a business abroad and want a UK presence",
+      "You need a business plan for a bank, investor or endorsing body",
+      "You're not sure which company structure suits you"
+    ],
+    "help": ["UK company formation guidance", "Business planning and development", "Startup consultancy", "Business growth strategies", "UK business opportunities"],
+    "outcome": "A recommended company structure, a business plan draft and a step-by-step list for registering.",
+    "steps": [
+      ["Understand the idea", "We go through your plans, budget and timescale."],
+      ["Choose a structure", "We explain the options, such as a limited company or a UK branch, and what each involves."],
+      ["Write the plan", "We help you build a business plan with realistic numbers."],
+      ["Register", "You get a step-by-step list for registering with Companies House and HMRC."]
+    ],
+    "faqs": [
+      ["Do I need to live in the UK to open a company?", "No. You can register a UK limited company from abroad, but you need a UK registered office address. Living and working here is a separate immigration question."],
+      ["Do you give legal or tax advice?", "We give practical business guidance. For formal legal or tax advice we'll tell you when you need a solicitor or accountant."],
+      ["Can this help with an Innovator Founder visa?", "The business plan is the core of that route. If you're applying for it, see our Innovator Founder visa service."]
+    ],
+    "related": ["innovator-founder-visa", "uk-immigration-routes", "career-coaching"]
+  },
+  {
+    "slug": "innovator-founder-visa",
+    "anchor": "innovator",
+    "name": "Innovator Founder visa",
+    "label": "Innovator Founder visa",
+    "title": "Innovator Founder Visa Business Plan Support | Platinum Pathway Services",
+    "description": "An honest assessment of your business idea for the UK Innovator Founder visa, and help preparing a business plan for endorsement.",
+    "h1": "Innovator Founder visa: business plan and endorsement support",
+    "kicker": "For entrepreneurs",
+    "image": "/assets/img/innovator.webp",
+    "imageAlt": "Founder presenting a business idea to a team",
+    "regulated": true,
+    "intro": [
+      "The Innovator Founder visa needs an approved endorsing body to agree that your business is innovative, viable and scalable. Many ideas don't pass that test, and it's better to find out early than after paying fees.",
+      "We look at your idea critically first. If it's worth pursuing, we help you build a business plan that answers the questions an endorsing body will ask."
+    ],
+    "who": [
+      "You have a new business idea you want to run in the UK",
+      "You want an honest view before spending money on an application",
+      "You need a business plan written for endorsement",
+      "You're moving from another route, such as Graduate or Skilled Worker"
+    ],
+    "help": ["Business idea assessment", "Innovative business planning", "Business proposal preparation", "Endorsement process guidance", "Application preparation support"],
+    "outcome": "An honest view of your idea and, if it's strong enough, a business plan ready for endorsement.",
+    "steps": [
+      ["Assess the idea", "We test it against the innovation, viability and scalability criteria."],
+      ["Decide", "If it isn't ready, we tell you why and what would need to change."],
+      ["Build the plan", "We help you write the business plan, financial forecasts and pitch."],
+      ["Prepare for endorsement", "We go through what the endorsing body will review and ask."]
+    ],
+    "faqs": [
+      ["Can you endorse my business?", "No. Only endorsing bodies approved by the Home Office can endorse an application. We help you prepare for that assessment."],
+      ["Is there a minimum investment?", "The route no longer has a fixed minimum investment, but you need enough funding to make the business plan credible. Check the current rules on GOV.UK."],
+      ["Do you give immigration advice on this route?", "Formal immigration advice is regulated in the UK and is only given by authorised advisers. Our help is with the business side: the idea, the plan and preparing for endorsement."]
+    ],
+    "related": ["business-consultation", "global-talent-visa", "uk-immigration-routes"]
+  },
+  {
+    "slug": "global-talent-visa",
+    "anchor": "global-talent",
+    "name": "Global Talent visa",
+    "label": "Global Talent visa",
+    "title": "Global Talent Visa Evidence Support | Platinum Pathway Services",
+    "description": "Find out whether your evidence is strong enough for the UK Global Talent visa in research, the arts or digital technology, and organise it for endorsement.",
+    "h1": "Global Talent visa: eligibility and evidence support",
+    "kicker": "For talented professionals",
+    "image": "/assets/img/global-talent.webp",
+    "imageAlt": "Researchers and tech professionals working at computers",
+    "regulated": true,
+    "intro": [
+      "Global Talent is for people who are already recognised as leaders, or emerging leaders, in research, the arts and culture or digital technology. The evidence matters more than anything else.",
+      "We help you work out whether you have enough of it, what's missing, and how to present it clearly for the endorsing body."
+    ],
+    "who": [
+      "You're a researcher, academic, artist or tech professional",
+      "You have awards, publications, media coverage or other recognition",
+      "You want to know if you qualify before applying",
+      "You need help organising evidence and recommendation letters"
+    ],
+    "help": ["Initial eligibility assessment", "Talent profile development", "Evidence preparation", "Recommendation letter guidance", "Endorsement application guidance"],
+    "outcome": "A clear view on whether your evidence is strong enough, and an organised evidence pack.",
+    "steps": [
+      ["Review your record", "We look at your career, recognition and the field you'd apply in."],
+      ["Find the gaps", "We compare your evidence with the endorsing body's criteria."],
+      ["Organise the evidence", "We help you select and present the strongest documents."],
+      ["Brief your referees", "We explain what a useful recommendation letter covers."]
+    ],
+    "faqs": [
+      ["Do I need a job offer for Global Talent?", "No. The route doesn't require a job offer or sponsor, which is one of its main advantages."],
+      ["Who decides if I'm eligible?", "An approved endorsing body for your field assesses your evidence, and then the Home Office decides the visa."],
+      ["Do you give immigration advice on this route?", "Formal immigration advice is only given by authorised advisers. We help you assess and organise your evidence."]
+    ],
+    "related": ["research-and-publication", "innovator-founder-visa", "skilled-worker-jobs"]
+  },
+  {
+    "slug": "uk-immigration-routes",
+    "anchor": "immigration",
+    "name": "Immigration routes",
+    "label": "Immigration routes",
+    "title": "UK Visa Routes Explained | Platinum Pathway Services",
+    "description": "Plain-English guidance on the UK visa routes that may fit your situation, with a checklist of documents for each. Regulated advice from authorised advisers only.",
+    "h1": "Understanding the UK visa routes that fit you",
+    "kicker": "For visa applicants",
+    "image": "/assets/img/westminster.webp",
+    "imageAlt": "Westminster and the Houses of Parliament in London",
+    "regulated": true,
+    "intro": [
+      "The UK has separate routes for study, work, business and talent, and each one has its own rules. People often pick the wrong one, or miss a better option they hadn't heard of.",
+      "We explain the routes that might apply to you and help you get your documents in order. Formal immigration advice is regulated in the UK, so that part is only given by an authorised adviser."
+    ],
+    "who": [
+      "You're not sure which UK visa route fits your plans",
+      "You want to compare study, work and business options",
+      "You need a clear list of the documents each route asks for",
+      "You want to know when you need a regulated adviser"
+    ],
+    "help": ["UK immigration pathway information", "Visa category guidance", "Eligibility information", "Documentation preparation", "Application process guidance"],
+    "outcome": "A summary of the routes that may apply to you and a checklist of the documents each one needs.",
+    "steps": [
+      ["Explain your plans", "Study, work, business or family: tell us what you want to do in the UK."],
+      ["Compare routes", "We set out the routes that may fit and their main requirements."],
+      ["Gather documents", "You get a checklist for the route you choose."],
+      ["Know when to get regulated advice", "If your case needs it, we tell you so you can speak to an authorised adviser."]
+    ],
+    "faqs": [
+      ["Are you regulated immigration advisers?", "Formal immigration advice in the UK can only be given by advisers regulated by the Immigration Advice Authority or by solicitors. We always tell you which kind of help you're getting."],
+      ["Where can I check the official rules?", "The Home Office publishes the rules and guidance for every route on GOV.UK. We always refer to the current version."],
+      ["Can you guarantee my visa?", "No. Only the Home Office decides visa applications. Anyone who promises a guaranteed visa should be avoided."]
+    ],
+    "related": ["uk-university-admissions", "skilled-worker-jobs", "innovator-founder-visa"]
+  },
+  {
+    "slug": "research-and-publication",
+    "anchor": "research",
+    "name": "Research & publication",
+    "label": "Research & publication",
+    "title": "PhD Research and Publication Support | Platinum Pathway Services",
+    "description": "Mentoring for PhD, DBA and master's students and academics: research proposals, methods, data analysis guidance and preparing manuscripts for journals.",
+    "h1": "Research and publication support for students and academics",
+    "kicker": "For PhD, DBA and master's students and academics",
+    "image": "/assets/img/research.webp",
+    "imageAlt": "Open books and handwritten research notes on a desk",
+    "intro": [
+      "Research goes faster with someone who has done it before. A proposal supervisors take seriously, methods that fit your question and a manuscript that suits the right journal all make a real difference.",
+      "We mentor you from the first idea to a published paper. You do the research and the writing; we guide, review and explain."
+    ],
+    "who": [
+      "You're writing a PhD or DBA research proposal",
+      "You're planning a master's dissertation or thesis",
+      "You want to publish your research in a journal",
+      "You've received reviewer comments and aren't sure how to respond"
+    ],
+    "help": ["PhD and DBA research proposals", "Dissertation and thesis planning", "Literature review and research methods", "Data analysis guidance (SPSS, qualitative and mixed methods)", "Journal selection and manuscript preparation", "Responding to reviewer comments", "Conference abstracts and presentations"],
+    "outcome": "A clear research plan, written feedback on your drafts, and a shortlist of journals or conferences that suit your work.",
+    "steps": [
+      ["Discuss your project", "Your topic, stage, deadlines and where you're stuck."],
+      ["Plan", "We agree a research plan and a realistic timetable."],
+      ["Review drafts", "You get written feedback on structure, argument and methods."],
+      ["Publish", "We help you choose journals and prepare your manuscript and responses to reviewers."]
+    ],
+    "faqs": [
+      ["Will you write my dissertation or paper?", "No. Your work has to be your own. We mentor, review and explain so you can write it well."],
+      ["Can you help with data analysis?", "Yes. We guide you through SPSS, qualitative and mixed methods analysis and how to report your results."],
+      ["Do you help with journal submissions?", "Yes. We help you shortlist suitable journals, prepare the manuscript to their guidelines and respond to reviewer comments."]
+    ],
+    "related": ["uk-university-admissions", "global-talent-visa", "fully-funded-programmes"]
+  }
+]

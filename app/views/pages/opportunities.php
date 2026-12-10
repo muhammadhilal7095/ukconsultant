@@ -2,8 +2,8 @@
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
   <section class="vhero">
-    <div class="vhero__bg" style="background-image:url(/assets/img/hero-video-poster.jpg)" aria-hidden="true">
-      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/hero-video-poster.jpg">
+    <div class="vhero__bg" style="background-image:url(/assets/img/hero-video-poster.webp)" aria-hidden="true">
+      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/hero-video-poster.webp">
         <source src="/assets/video/hero-1.mp4" type="video/mp4" media="(min-width: 700px)">
         <source src="/assets/video/hero-1-m.mp4" type="video/mp4">
       </video>
@@ -42,7 +42,7 @@
   <section class="op-group" id="study">
     <div class="container op-group__grid">
       <div class="op-group__media reveal">
-        <img src="/assets/img/study.jpg" alt="Students in a library" loading="lazy">
+        <img src="/assets/img/study.webp" width="1600" height="1067" decoding="async" alt="Students in a library" loading="lazy">
         <span class="sp-block__cat">Study</span>
         <span class="sp-block__num">01</span>
       </div>
@@ -88,7 +88,7 @@
   <section class="op-group op-group--alt" id="work">
     <div class="container op-group__grid">
       <div class="op-group__media reveal">
-        <img src="/assets/img/employment.jpg" alt="Professional in a suit" loading="lazy">
+        <img src="/assets/img/employment.webp" width="1600" height="1067" decoding="async" alt="Professional in a suit" loading="lazy">
         <span class="sp-block__cat">Work</span>
         <span class="sp-block__num">02</span>
       </div>
@@ -134,7 +134,7 @@
   <section class="op-group" id="build">
     <div class="container op-group__grid">
       <div class="op-group__media reveal">
-        <img src="/assets/img/innovator.jpg" alt="Founder presenting to a team" loading="lazy">
+        <img src="/assets/img/innovator.webp" width="1600" height="900" decoding="async" alt="Founder presenting to a team" loading="lazy">
         <span class="sp-block__cat">Talent &amp; business</span>
         <span class="sp-block__num">03</span>
       </div>

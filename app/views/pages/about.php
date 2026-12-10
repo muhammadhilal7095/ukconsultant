@@ -2,8 +2,8 @@
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
   <section class="vhero">
-    <div class="vhero__bg" style="background-image:url(/assets/img/about-video-poster.jpg)" aria-hidden="true">
-      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/about-video-poster.jpg">
+    <div class="vhero__bg" style="background-image:url(/assets/img/about-video-poster.webp)" aria-hidden="true">
+      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/about-video-poster.webp">
         <source src="/assets/video/hero-3.mp4" type="video/mp4" media="(min-width: 700px)">
         <source src="/assets/video/hero-3-m.mp4" type="video/mp4">
       </video>
@@ -40,7 +40,7 @@
         </div>
       </div>
       <div class="story__photo reveal">
-        <img src="/assets/img/westminster.jpg" alt="Westminster and the Houses of Parliament, London" loading="lazy">
+        <img src="/assets/img/westminster.webp" width="1600" height="1066" decoding="async" alt="Westminster and the Houses of Parliament, London" loading="lazy">
         <blockquote class="story__quote"><span aria-hidden="true">&ldquo;</span>We don't do Canada, Australia or Dubai. Just the UK.</blockquote>
       </div>
     </div>
@@ -54,8 +54,8 @@
         <p>Most of our clients fit one of these four groups. If you're somewhere in between, that's fine too.</p>
       </div>
       <div class="who2s__grid">
-        <a class="who2 reveal" href="/services#study">
-          <img src="/assets/img/study.jpg" alt="Students in a library" loading="lazy">
+        <a class="who2 reveal" href="/services/uk-university-admissions">
+          <img src="/assets/img/study.webp" width="1600" height="1067" decoding="async" alt="Students in a library" loading="lazy">
           <div class="who2__body">
             <span class="who2__num">01</span>
             <h3>Students</h3>
@@ -63,8 +63,8 @@
             <span class="who2__more">See how we help <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
           </div>
         </a>
-        <a class="who2 reveal" href="/services#employment">
-          <img src="/assets/img/employment.jpg" alt="Professional in a suit" loading="lazy">
+        <a class="who2 reveal" href="/services/skilled-worker-jobs">
+          <img src="/assets/img/employment.webp" width="1600" height="1067" decoding="async" alt="Professional in a suit" loading="lazy">
           <div class="who2__body">
             <span class="who2__num">02</span>
             <h3>Professionals</h3>
@@ -72,8 +72,8 @@
             <span class="who2__more">See how we help <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
           </div>
         </a>
-        <a class="who2 reveal" href="/services#innovator">
-          <img src="/assets/img/innovator.jpg" alt="Founder presenting to a team" loading="lazy">
+        <a class="who2 reveal" href="/services/innovator-founder-visa">
+          <img src="/assets/img/innovator.webp" width="1600" height="900" decoding="async" alt="Founder presenting to a team" loading="lazy">
           <div class="who2__body">
             <span class="who2__num">03</span>
             <h3>Founders</h3>
@@ -81,8 +81,8 @@
             <span class="who2__more">See how we help <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span>
           </div>
         </a>
-        <a class="who2 reveal" href="/services#global-talent">
-          <img src="/assets/img/global-talent.jpg" alt="People working at computers" loading="lazy">
+        <a class="who2 reveal" href="/services/global-talent-visa">
+          <img src="/assets/img/global-talent.webp" width="1600" height="1067" decoding="async" alt="People working at computers" loading="lazy">
           <div class="who2__body">
             <span class="who2__num">04</span>
             <h3>Researchers &amp; tech</h3>
@@ -122,7 +122,7 @@
 
   <section class="section" style="padding-top:0">
     <div class="container">
-      <div class="cta reveal" style="background-image:url(/assets/img/london-dusk.jpg)">
+      <div class="cta reveal" style="background-image:url(/assets/img/london-dusk.webp)">
         <div><h2>Want to talk it through?</h2><p>Send us a message and we'll set up a call.</p></div>
         <a href="/contact" class="btn btn--primary">Get in touch</a>
       </div>

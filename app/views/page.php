@@ -3,7 +3,7 @@
 <main id="main">
   <?php if ($page['status'] !== 'published'): ?><div class="bl-preview">Preview: this page is not published yet. <a href="/admin/pages/<?= (int) $page['id'] ?>">Back to editor</a></div><?php endif; ?>
   <section class="vhero vhero--short">
-    <div class="vhero__bg" style="background-image:url(<?= e($page['hero_image'] ?: '/assets/img/services-video-poster.jpg') ?>)" aria-hidden="true"></div>
+    <div class="vhero__bg" style="background-image:url(<?= e($page['hero_image'] ?: '/assets/img/services-video-poster.webp') ?>)" aria-hidden="true"></div>
     <div class="container vhero__inner">
       <nav class="vhero__crumb" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span><?= e($page['title']) ?></span></nav>
       <span class="vhero__rule" aria-hidden="true"></span>

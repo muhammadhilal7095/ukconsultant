@@ -29,7 +29,7 @@ function unique_slug(string $table, string $base, int $excludeId = 0): string {
 }
 
 // Slugs that would clash with the site's own addresses
-const RESERVED = ['admin', 'api', 'blog', 'assets', 'uploads', 'about', 'services', 'uk-opportunities', 'career-resources', 'contact', 'legal',
+const RESERVED = ['admin', 'faq', 'terms', 'api', 'blog', 'assets', 'uploads', 'about', 'services', 'uk-opportunities', 'career-resources', 'contact', 'legal',
   'sitemap.xml', 'robots.txt', 'healthz', 'admin-assets', 'app', 'index', 'config'];
 
 function strip_html(?string $html): string {

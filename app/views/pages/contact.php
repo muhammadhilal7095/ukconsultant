@@ -2,8 +2,8 @@
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
   <section class="vhero">
-    <div class="vhero__bg" style="background-image:url(/assets/img/contact-video-poster.jpg)" aria-hidden="true">
-      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/contact-video-poster.jpg">
+    <div class="vhero__bg" style="background-image:url(/assets/img/contact-video-poster.webp)" aria-hidden="true">
+      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/contact-video-poster.webp">
         <source src="/assets/video/hero-5.mp4" type="video/mp4" media="(min-width: 700px)">
         <source src="/assets/video/hero-5-m.mp4" type="video/mp4">
       </video>

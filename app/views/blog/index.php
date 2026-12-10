@@ -15,8 +15,8 @@
 ?>
 <main id="main">
   <section class="vhero bh">
-    <div class="vhero__bg" style="background-image:url(/assets/img/resources-video-poster.jpg)" aria-hidden="true">
-      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/resources-video-poster.jpg">
+    <div class="vhero__bg" style="background-image:url(/assets/img/resources-video-poster.webp)" aria-hidden="true">
+      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/resources-video-poster.webp">
         <source src="/assets/video/hero-4.mp4" type="video/mp4" media="(min-width: 700px)">
         <source src="/assets/video/hero-4-m.mp4" type="video/mp4">
       </video>
@@ -51,7 +51,7 @@
           <h2><?= e($first['title']) ?></h2>
           <p><?= e(truncate($first['excerpt'], 190)) ?></p>
           <div class="bf-card__meta">
-            <span class="bf-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" alt="" style="width:76%;height:auto"></span>
+            <span class="bf-av" aria-hidden="true"><img src="/assets/img/logo-mark-white.png" width="240" height="144" decoding="async" loading="lazy" alt="" style="width:76%;height:auto"></span>
             <span><b><?= e($first['author_name'] ?: $site['name']) ?></b><?= e(format_date($first['published_at'])) ?> · <?= reading_time($first['content']) ?> min read</span>
             <span class="bf-card__go"><?= $arrow ?></span>
           </div>

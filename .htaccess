@@ -1,4 +1,4 @@
-# Muhammad Hilal Global Consultancy website (PHP)
+# Platinum Pathway Services website (PHP)
 Options -Indexes
 DirectoryIndex index.php
 AddDefaultCharset UTF-8
@@ -6,6 +6,16 @@ AddDefaultCharset UTF-8
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # One address only: www.example.co.uk -> example.co.uk
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # Always use HTTPS (not on local test servers)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteCond %{HTTP_HOST} !^(localhost|127\.0\.0\.1)(:\d+)?$ [NC]
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
   # Private folders and files
   RewriteRule ^(app|data)(/|$) - [F,L]
@@ -22,17 +32,28 @@ AddDefaultCharset UTF-8
 
 # Faster loading: compress text files
 <IfModule mod_deflate.c>
-  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/javascript application/json application/xml image/svg+xml
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml text/javascript application/javascript application/json application/xml application/rss+xml application/manifest+json image/svg+xml image/x-icon
 </IfModule>
 
-# Browser caching for images, CSS, JS and videos
+# Browser caching. CSS and JS links carry ?v=<version>, so they can be cached for a year.
 <IfModule mod_expires.c>
   ExpiresActive On
-  ExpiresByType image/jpeg "access plus 30 days"
-  ExpiresByType image/png "access plus 30 days"
-  ExpiresByType image/webp "access plus 30 days"
-  ExpiresByType image/svg+xml "access plus 30 days"
-  ExpiresByType video/mp4 "access plus 30 days"
-  ExpiresByType text/css "access plus 30 days"
-  ExpiresByType application/javascript "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 180 days"
+  ExpiresByType image/png "access plus 180 days"
+  ExpiresByType image/webp "access plus 180 days"
+  ExpiresByType image/svg+xml "access plus 180 days"
+  ExpiresByType image/x-icon "access plus 180 days"
+  ExpiresByType video/mp4 "access plus 180 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(css|js)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpe?g|png|svg|ico|mp4)$">
+    Header set Cache-Control "public, max-age=15552000"
+  </FilesMatch>
 </IfModule>

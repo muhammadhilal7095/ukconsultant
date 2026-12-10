@@ -4,7 +4,7 @@ declare(strict_types=1);
 define('ROOT', dirname(__DIR__));
 define('APP', __DIR__);
 define('UPLOAD_DIR', ROOT . '/uploads');
-define('ASSET_VERSION', '69');
+define('ASSET_VERSION','70');
 
 if (!is_file(ROOT . '/config.php')) { require APP . '/setup.php'; }
 require ROOT . '/config.php';
@@ -49,8 +49,9 @@ function settings(bool $fresh = false): array {
   if ($cache === null || $fresh) {
     $cache = [];
     foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
-    if (!isset($cache['brand_v4'])) {
-      brand_rename();
+    if (!isset($cache['brand_v4']) || !isset($cache['seo_v5'])) {
+      if (!isset($cache['brand_v4'])) brand_rename();
+      if (!isset($cache['seo_v5'])) seo_update_v5();
       $cache = [];
       foreach (rows('SELECT setting_key, setting_value FROM settings') as $r) $cache[$r['setting_key']] = (string) $r['setting_value'];
     }
@@ -86,6 +87,31 @@ function brand_rename(): void {
   ];
   foreach ($fixes as [$sql, $args]) { try { q($sql, $args); } catch (Throwable $e) {} }
   try { q("INSERT INTO settings (setting_key, setting_value) VALUES ('brand_v4', '1') ON DUPLICATE KEY UPDATE setting_value = '1'"); } catch (Throwable $e) {}
+}
+// One-time SEO update (education consultancy keywords, new service page links).
+// Only rows that still hold the original text are changed, so edits made in the admin are kept.
+function seo_update_v5(): void {
+  $meta = [
+    ['/', 'UK Study, Work & Business Consultancy | Platinum Pathway Services', 'Education Consultancy in Manchester, UK | Platinum Pathway Services',
+      'Manchester education consultancy for UK university admissions, fully funded programmes, research support, sponsored jobs and business setup. Honest advice.'],
+    ['/about', 'About Us | Platinum Pathway Services', 'About Us: Education Consultancy in Manchester | Platinum Pathway Services',
+      'An education consultancy in Manchester helping students, professionals and founders study, work and do business in the UK. Honest advice, no false promises.'],
+    ['/services', 'Our Services: UK Study, Jobs & Business | Platinum Pathway Services', 'Education Consultancy Services in the UK | Platinum Pathway Services', null],
+    ['/contact', 'Contact Us: Book a UK Consultation | Platinum Pathway Services', 'Contact Us: Book an Education Consultation | Platinum Pathway Services', null],
+  ];
+  foreach ($meta as [$path, $oldTitle, $title, $desc]) {
+    try {
+      q('UPDATE seo_pages SET title = ? WHERE path = ? AND title = ?', [$title, $path, $oldTitle]);
+      if ($desc) q('UPDATE seo_pages SET description = ? WHERE path = ? AND title = ?', [$desc, $path, $title]);
+    } catch (Throwable $e) {}
+  }
+  // Blog links that pointed at sections of /services now go to the service's own page
+  $links = ['study' => 'uk-university-admissions', 'scholarships' => 'fully-funded-programmes', 'employment' => 'skilled-worker-jobs', 'career' => 'career-coaching',
+    'business' => 'business-consultation', 'innovator' => 'innovator-founder-visa', 'global-talent' => 'global-talent-visa', 'immigration' => 'uk-immigration-routes', 'research' => 'research-and-publication'];
+  foreach ($links as $a => $slug) {
+    try { q('UPDATE posts SET content = REPLACE(content, ?, ?) WHERE content LIKE ?', ['/services#' . $a . '"', '/services/' . $slug . '"', '%/services#' . $a . '"%']); } catch (Throwable $e) {}
+  }
+  try { q("INSERT INTO settings (setting_key, setting_value) VALUES ('seo_v5', '1') ON DUPLICATE KEY UPDATE setting_value = '1'"); } catch (Throwable $e) {}
 }
 function setting(string $k): string { return settings()[$k] ?? ''; }
 function save_settings(array $vals): void {

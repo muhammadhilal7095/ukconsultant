@@ -1,7 +1,7 @@
 <?php include APP . '/views/partials/head.php'; ?>
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
-  <section class="page-hero crs-hero" style="background-image:url(/assets/img/students-group.jpg)">
+  <section class="page-hero crs-hero" style="background-image:url(/assets/img/students-group.webp)">
     <div class="container">
       <div class="breadcrumb"><a href="/">Home</a> / Approved courses</div>
       <h1>Approved courses</h1>

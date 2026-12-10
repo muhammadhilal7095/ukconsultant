@@ -2,8 +2,8 @@
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
   <section class="vhero">
-    <div class="vhero__bg" style="background-image:url(/assets/img/resources-video-poster.jpg)" aria-hidden="true">
-      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/resources-video-poster.jpg">
+    <div class="vhero__bg" style="background-image:url(/assets/img/resources-video-poster.webp)" aria-hidden="true">
+      <video class="vhero__video" autoplay muted loop playsinline preload="metadata" poster="/assets/img/resources-video-poster.webp">
         <source src="/assets/video/hero-4.mp4" type="video/mp4" media="(min-width: 700px)">
         <source src="/assets/video/hero-4-m.mp4" type="video/mp4">
       </video>
@@ -71,7 +71,7 @@
   <section class="rs-coach">
     <div class="container rs-coach__grid">
       <div class="rs-coach__photo reveal">
-        <img src="/assets/img/career.jpg" alt="Young professional ready for an interview" loading="lazy">
+        <img src="/assets/img/career.webp" width="1000" height="1498" decoding="async" alt="Young professional ready for an interview" loading="lazy">
       </div>
       <div class="rs-coach__text reveal">
         <span class="sp-block__who">Career coaching</span>

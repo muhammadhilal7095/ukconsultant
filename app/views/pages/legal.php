@@ -1,7 +1,7 @@
 <?php include APP . '/views/partials/head.php'; ?>
 <?php include APP . '/views/partials/header.php'; ?>
 <main id="main">
-  <section class="page-hero" style="background-image:url(/assets/img/london-dusk.jpg)">
+  <section class="page-hero" style="background-image:url(/assets/img/london-dusk.webp)">
     <div class="container">
       <div class="breadcrumb"><a href="/">Home</a> / Disclaimer &amp; Privacy</div>
       <h1>Disclaimer &amp; Privacy</h1>

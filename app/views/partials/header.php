@@ -10,7 +10,7 @@
 
 <header class="header">
   <div class="container">
-    <a href="/" class="brand brand--logo" aria-label="Platinum Pathway Services home"><img class="brand__img" src="/assets/img/logo-horizontal.png" width="973" height="164" alt="Platinum Pathway Services"></a>
+    <a href="/" class="brand brand--logo" aria-label="Platinum Pathway Services home"><img class="brand__img" src="/assets/img/logo-horizontal.png" decoding="async" width="973" height="164" alt="Platinum Pathway Services"></a>
     <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Main">
       <?php foreach ([['/', 'Home'], ['/about', 'About Us'], ['/services', 'Our Services'], ['/courses', 'Courses'], ['/uk-opportunities', 'UK Opportunities'], ['/career-resources', 'Resources'], ['/blog', 'Blog'], ['/contact', 'Contact Us']] as $n):

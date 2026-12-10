@@ -14,7 +14,7 @@
   var wa = function (text) { return 'https://wa.me/' + WHATSAPP + (text ? '?text=' + encodeURIComponent(text) : ''); };
   var A = {
     book: function (s, label) { return { label: label || 'Book a chat', href: '/contact?service=' + s, primary: true }; },
-    details: function (id, label) { return { label: label || 'More about this', href: '/services#' + id }; },
+    details: function (id, label) { var P = { study: 'uk-university-admissions', scholarships: 'fully-funded-programmes', employment: 'skilled-worker-jobs', career: 'career-coaching', business: 'business-consultation', innovator: 'innovator-founder-visa', 'global-talent': 'global-talent-visa', immigration: 'uk-immigration-routes', research: 'research-and-publication' }; return { label: label || 'More about this', href: P[id] ? '/services/' + P[id] : '/services#' + id }; },
     whatsapp: function (t, label) { return { label: label || 'Message us on WhatsApp', href: wa(t), ext: true, wa: true }; },
     page: function (label, href) { return { label: label, href: href }; }
   };

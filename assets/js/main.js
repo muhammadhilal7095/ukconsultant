@@ -60,7 +60,7 @@
           if (res.ok) {
             msg.textContent = 'Thank you. Your enquiry has been received and we\'ll be in touch shortly.';
             form.reset();
-            if (window.gtag) window.gtag('event', 'generate_lead', { form: 'contact' });
+            if (window.gtag) window.gtag('event', 'generate_lead', { form: 'contact', service: data.service || '' });
           } else {
             msg.textContent = res.error || 'Sorry, something went wrong. Please try again or message us on WhatsApp.';
             msg.classList.add('form-msg--error');
@@ -293,4 +293,18 @@
   var msg = document.getElementById('message');
   var course = new URLSearchParams(location.search).get('course');
   if (msg && course && !msg.value) msg.value = "I'm interested in the " + course.slice(0, 120) + '. ';
+})();
+
+// GA4 conversion events: phone, email and WhatsApp clicks, and consultation buttons
+(function () {
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || !window.gtag) return;
+    var href = a.getAttribute('href') || '';
+    var where = location.pathname;
+    if (href.indexOf('tel:') === 0) window.gtag('event', 'phone_click', { link_url: href, page: where });
+    else if (href.indexOf('mailto:') === 0) window.gtag('event', 'email_click', { link_url: href, page: where });
+    else if (href.indexOf('wa.me/') !== -1 || href.indexOf('whatsapp.com') !== -1) window.gtag('event', 'whatsapp_click', { link_url: href, page: where });
+    else if (href.indexOf('/contact') === 0 && /consult|book/i.test(a.textContent)) window.gtag('event', 'consultation_click', { link_text: a.textContent.trim().slice(0, 60), page: where });
+  }, true);
 })();

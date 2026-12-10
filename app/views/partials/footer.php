@@ -14,7 +14,7 @@
   <div class="container">
     <div class="fx__grid">
       <div class="fx__brand">
-        <a href="/" class="brand brand--full" aria-label="Platinum Pathway Services home"><img src="/assets/img/logo-white.png" width="900" height="508" alt="Platinum Pathway Services: Your Education. Our Guidance. A Brighter Future."></a>
+        <a href="/" class="brand brand--full" aria-label="Platinum Pathway Services home"><img src="/assets/img/logo-white.png" decoding="async" loading="lazy" width="900" height="508" alt="Platinum Pathway Services: Your Education. Our Guidance. A Brighter Future."></a>
         <p>UK study, work and business guidance for people moving to or building a career in the UK.</p>
         <?php require_once __DIR__ . '/social-icons.php';
         $socials = array_filter([['social_linkedin', 'LinkedIn'], ['social_facebook', 'Facebook'], ['social_instagram', 'Instagram'], ['social_youtube', 'YouTube'], ['social_x', 'X']], fn($s2) => $settings[$s2[0]] !== '');
@@ -23,7 +23,7 @@
         </div><?php endif; ?>
       </div>
       <div>
-        <h4>Company</h4>
+        <h3 class="fx__h">Company</h3>
         <ul class="fx__links">
           <li><a href="/about">About us</a></li>
           <li><a href="/uk-opportunities">UK opportunities</a></li>
@@ -31,24 +31,26 @@
           <li><a href="/blog">Blog</a></li>
           <li><a href="/contact">Contact us</a></li>
           <li><a href="/courses">Approved courses</a></li>
+          <li><a href="/faq">FAQ</a></li>
           <li><a href="/legal">Disclaimer &amp; privacy</a></li>
+          <li><a href="/terms">Terms and conditions</a></li>
           <?php foreach ($footerPages ?? [] as $fp): ?><li><a href="/<?= e($fp['slug']) ?>"><?= e($fp['title']) ?></a></li><?php endforeach; ?>
         </ul>
       </div>
       <div>
-        <h4>Services</h4>
+        <h3 class="fx__h">Services</h3>
         <ul class="fx__links">
-          <li><a href="/services#study">Study in the UK</a></li>
-          <li><a href="/services#employment">Skilled Worker jobs</a></li>
-          <li><a href="/services#business">Business consultation</a></li>
-          <li><a href="/services#scholarships">Fully funded programmes</a></li>
-          <li><a href="/services#research">Research &amp; publication</a></li>
-          <li><a href="/services#global-talent">Global Talent</a></li>
-          <li><a href="/services#immigration">Immigration routes</a></li>
+          <li><a href="/services/uk-university-admissions">Study in the UK</a></li>
+          <li><a href="/services/skilled-worker-jobs">Skilled Worker jobs</a></li>
+          <li><a href="/services/business-consultation">Business consultation</a></li>
+          <li><a href="/services/fully-funded-programmes">Fully funded programmes</a></li>
+          <li><a href="/services/research-and-publication">Research &amp; publication</a></li>
+          <li><a href="/services/global-talent-visa">Global Talent</a></li>
+          <li><a href="/services/uk-immigration-routes">Immigration routes</a></li>
         </ul>
       </div>
       <div>
-        <h4>Get in touch</h4>
+        <h3 class="fx__h">Get in touch</h3>
         <ul class="fx__contact">
           <li><span class="fx__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span><a href="mailto:support@platinumpathwayservices.co.uk">support@<wbr>platinumpathwayservices.co.uk</a></li>
           <li><span class="fx__ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><a href="tel:+447442507578">+44 7442 507578</a></li>
@@ -61,7 +63,7 @@
   <div class="fx2__bottom">
     <div class="container fx__bottom">
       <span>&copy; <span id="year"><?= gmdate('Y') ?></span> Platinum Pathway Services. All rights reserved.</span>
-      <nav aria-label="Legal"><a href="/legal">Disclaimer</a><a href="/legal#privacy">Privacy policy</a><a href="#top" class="fx__top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &uarr;</a></nav>
+      <nav aria-label="Legal"><a href="/legal">Disclaimer</a><a href="/legal#privacy">Privacy policy</a><a href="/terms">Terms</a><a href="#top" class="fx__top" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top &uarr;</a></nav>
     </div>
   </div>
 </footer>

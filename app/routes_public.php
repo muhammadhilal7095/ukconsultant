@@ -41,6 +41,54 @@ if (isset($PAGES[$path])) {
   public_page('pages/' . $view, ['seo' => seo_for_builtin($path, $label), 'latestPosts' => $view === 'home' ? latest_posts(3) : []]);
 }
 
+// ---------- Individual service pages ----------
+if (preg_match('#^/services/([a-z0-9-]+)$#', $path, $m)) {
+  $svc = service_by('slug', $m[1]);
+  if (!$svc) {
+    // /services/study → /services/uk-university-admissions (old anchor names)
+    $old = service_by('anchor', $m[1]);
+    if ($old) redirect('/services/' . $old['slug'], 301);
+    not_found();
+  }
+  $url = '/services/' . $svc['slug'];
+  $related = array_values(array_filter(array_map(fn($sl) => service_by('slug', $sl), $svc['related'])));
+  $faqs = array_map(fn($f) => ['q' => $f[0], 'a' => $f[1]], $svc['faqs']);
+  $s = seo_build([
+    'path' => $url,
+    'title' => $svc['title'],
+    'description' => $svc['description'],
+    'image' => jpg_of($svc['image']),
+    'imageAlt' => $svc['imageAlt'],
+    'preload' => $svc['image'],
+    'crumbs' => [['Our services', '/services'], [$svc['name'], $url]],
+    'extraJsonld' => [clean_ld([
+      '@context' => 'https://schema.org', '@type' => 'Service', '@id' => abs_url($url) . '#service',
+      'name' => $svc['label'], 'serviceType' => $svc['label'], 'description' => $svc['description'], 'url' => abs_url($url),
+      'image' => abs_url(jpg_of($svc['image'])), 'provider' => ['@id' => site_url() . '/#organization'],
+      'areaServed' => ['@type' => 'Country', 'name' => 'United Kingdom'], 'audience' => ['@type' => 'Audience', 'audienceType' => $svc['kicker']],
+    ]), ld_faq($faqs, $url)],
+  ]);
+  public_page('pages/service', ['seo' => $s, 'svc' => $svc, 'related' => $related]);
+}
+
+// ---------- FAQ and terms ----------
+if ($path === '/faq') {
+  $s = seo_for_builtin('/faq', 'FAQ');
+  $s['jsonld'][] = ld_faq(GENERAL_FAQ, '/faq');
+  public_page('pages/faq', ['seo' => $s, 'general' => GENERAL_FAQ, 'services' => service_pages()]);
+}
+if ($path === '/terms') public_page('pages/terms', ['seo' => seo_for_builtin('/terms', 'Terms and conditions')]);
+
+// ---------- Friendly aliases → the real page (301) ----------
+$ALIASES = [
+  '/about-us' => '/about', '/contact-us' => '/contact', '/our-services' => '/services', '/faqs' => '/faq',
+  '/privacy' => '/legal#privacy', '/privacy-policy' => '/legal#privacy', '/disclaimer' => '/legal', '/terms-and-conditions' => '/terms',
+  '/education-consultancy' => '/services/uk-university-admissions', '/study-abroad' => '/services/uk-university-admissions',
+  '/study-in-the-uk' => '/services/uk-university-admissions', '/university-admission-guidance' => '/services/uk-university-admissions',
+  '/student-consultation' => '/contact?service=study', '/approved-courses' => '/courses',
+];
+if (isset($ALIASES[$path])) redirect($ALIASES[$path], 301);
+
 // Old .html addresses → clean URLs
 if (preg_match('#^/([a-z]+)\.html$#', $path, $m)) {
   $OLD = ['index' => '/', 'about' => '/about', 'services' => '/services', 'opportunities' => '/uk-opportunities', 'resources' => '/career-resources', 'contact' => '/contact', 'legal' => '/legal'];
